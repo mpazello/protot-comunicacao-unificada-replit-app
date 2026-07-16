@@ -3,13 +3,27 @@ info:
   # Do not change the title, if the title changes, the import paths will be broken
   title: Api
   version: 0.1.0
-  description: API specification
+  description: TCE-PR Comunicação Unificada API specification
 servers:
   - url: /api
     description: Base API path
 tags:
   - name: health
     description: Health operations
+  - name: auth
+    description: Authentication
+  - name: demandas
+    description: Demandas (formal requests/communications)
+  - name: informativos
+    description: Informativos (notices/newsletters)
+  - name: calendar
+    description: Calendar events
+  - name: certidao
+    description: Certidão Liberatória
+  - name: logs
+    description: Read and favorite audit logs
+  - name: dashboard
+    description: Dashboard summary
 paths:
   /healthz:
     get:
@@ -24,6 +38,342 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/HealthStatus"
+
+  /auth/login:
+    post:
+      operationId: login
+      tags: [auth]
+      summary: Log in with CPF and password
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/LoginInput"
+      responses:
+        "200":
+          description: Logged in
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/User"
+        "401":
+          description: Invalid credentials
+
+  /auth/logout:
+    post:
+      operationId: logout
+      tags: [auth]
+      summary: Log out the current user
+      responses:
+        "204":
+          description: Logged out
+
+  /auth/me:
+    get:
+      operationId: getCurrentUser
+      tags: [auth]
+      summary: Get the currently logged in user
+      responses:
+        "200":
+          description: Current user
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/User"
+        "401":
+          description: Not authenticated
+
+  /demandas:
+    get:
+      operationId: listDemandas
+      tags: [demandas]
+      summary: List all demandas
+      parameters:
+        - name: status
+          in: query
+          required: false
+          schema:
+            type: string
+            enum: [Vencida, Pendente, Concluída, Atrasada]
+        - name: system
+          in: query
+          required: false
+          schema:
+            type: string
+        - name: favorited
+          in: query
+          required: false
+          schema:
+            type: boolean
+      responses:
+        "200":
+          description: List of demandas
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Demanda"
+
+  /demandas/{id}:
+    get:
+      operationId: getDemanda
+      tags: [demandas]
+      summary: Get a single demanda by id
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Demanda detail
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Demanda"
+        "404":
+          description: Not found
+
+  /demandas/{id}/favorite:
+    post:
+      operationId: toggleDemandaFavorite
+      tags: [demandas]
+      summary: Toggle favorite status for a demanda
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Updated demanda
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Demanda"
+        "404":
+          description: Not found
+
+  /informativos:
+    get:
+      operationId: listInformativos
+      tags: [informativos]
+      summary: List all informativos
+      parameters:
+        - name: read
+          in: query
+          required: false
+          schema:
+            type: boolean
+        - name: system
+          in: query
+          required: false
+          schema:
+            type: string
+        - name: isFavorite
+          in: query
+          required: false
+          schema:
+            type: boolean
+      responses:
+        "200":
+          description: List of informativos
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Informativo"
+
+  /informativos/{id}:
+    get:
+      operationId: getInformativo
+      tags: [informativos]
+      summary: Get a single informativo by id
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Informativo detail
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Informativo"
+        "404":
+          description: Not found
+
+  /informativos/{id}/read:
+    post:
+      operationId: markInformativoRead
+      tags: [informativos]
+      summary: Mark an informativo as read (creates a read log entry)
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Updated informativo
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Informativo"
+        "404":
+          description: Not found
+    delete:
+      operationId: markInformativoUnread
+      tags: [informativos]
+      summary: Mark an informativo as unread (removes its read log entry)
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Updated informativo
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Informativo"
+        "404":
+          description: Not found
+
+  /informativos/{id}/favorite:
+    post:
+      operationId: toggleInformativoFavorite
+      tags: [informativos]
+      summary: Toggle favorite status for an informativo
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Updated informativo
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Informativo"
+        "404":
+          description: Not found
+
+  /calendar-events:
+    get:
+      operationId: listCalendarEvents
+      tags: [calendar]
+      summary: List calendar events
+      parameters:
+        - name: system
+          in: query
+          required: false
+          schema:
+            type: string
+        - name: status
+          in: query
+          required: false
+          schema:
+            type: string
+            enum: [Vencida, Pendente, Concluída]
+        - name: isFavorite
+          in: query
+          required: false
+          schema:
+            type: boolean
+      responses:
+        "200":
+          description: List of calendar events
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/CalendarEvent"
+
+  /pendencias:
+    get:
+      operationId: listPendencias
+      tags: [certidao]
+      summary: List pendencias blocking the certidão liberatória
+      responses:
+        "200":
+          description: List of pendencias
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Pendencia"
+
+  /certidao:
+    get:
+      operationId: getCertidaoStatus
+      tags: [certidao]
+      summary: Get the current certidão liberatória status
+      responses:
+        "200":
+          description: Certidão status
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/CertidaoStatus"
+
+  /read-logs:
+    get:
+      operationId: listReadLogs
+      tags: [logs]
+      summary: List informativo read logs (control table)
+      responses:
+        "200":
+          description: List of read logs
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/ReadLog"
+
+  /favorite-logs:
+    get:
+      operationId: listFavoriteLogs
+      tags: [logs]
+      summary: List favorite logs (control table) for demandas and informativos
+      responses:
+        "200":
+          description: List of favorite logs
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/FavoriteLog"
+
+  /dashboard/summary:
+    get:
+      operationId: getDashboardSummary
+      tags: [dashboard]
+      summary: Get aggregate counts for the dashboard overview
+      responses:
+        "200":
+          description: Dashboard summary
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/DashboardSummary"
+
 components:
   schemas:
     HealthStatus:
@@ -34,3 +384,206 @@ components:
       required:
         - status
 
+    LoginInput:
+      type: object
+      required: [cpf, password]
+      properties:
+        cpf:
+          type: string
+        password:
+          type: string
+
+    User:
+      type: object
+      required: [id, name, org, cpf]
+      properties:
+        id:
+          type: string
+        name:
+          type: string
+        org:
+          type: string
+        cpf:
+          type: string
+        avatarUrl:
+          type: ["string", "null"]
+
+    Signature:
+      type: object
+      required: [name, role]
+      properties:
+        name:
+          type: string
+        role:
+          type: string
+
+    Demanda:
+      type: object
+      required: [id, system, systemId, title, deadline, status, author, entity, summary]
+      properties:
+        id:
+          type: string
+        system:
+          type: string
+        systemId:
+          type: string
+        title:
+          type: string
+        deadline:
+          type: string
+        status:
+          type: string
+          enum: [Vencida, Pendente, Concluída, Atrasada]
+        unread:
+          type: boolean
+        favorited:
+          type: boolean
+        author:
+          type: string
+        entity:
+          type: string
+        summary:
+          type: string
+        channel:
+          type: ["string", "null"]
+        content:
+          type: ["string", "null"]
+        dateReceived:
+          type: ["string", "null"]
+        signatures:
+          type: ["array", "null"]
+          items:
+            $ref: "#/components/schemas/Signature"
+
+    Informativo:
+      type: object
+      required: [id, system, systemId, title, date, read, category, content]
+      properties:
+        id:
+          type: string
+        system:
+          type: string
+        systemId:
+          type: string
+        title:
+          type: string
+        date:
+          type: string
+        read:
+          type: boolean
+        category:
+          type: string
+        content:
+          type: string
+        isFavorite:
+          type: boolean
+        unidade:
+          type: ["string", "null"]
+        demandante:
+          type: ["string", "null"]
+        demandado:
+          type: ["string", "null"]
+        responsavelAbertura:
+          type: ["string", "null"]
+        textoConclusao:
+          type: ["string", "null"]
+        linkOrigem:
+          type: ["string", "null"]
+
+    CalendarEvent:
+      type: object
+      required: [id, date, system, systemId, status]
+      properties:
+        id:
+          type: string
+        date:
+          type: string
+        system:
+          type: string
+        systemId:
+          type: string
+        status:
+          type: string
+          enum: [Vencida, Pendente, Concluída]
+        isFavorite:
+          type: boolean
+
+    Pendencia:
+      type: object
+      required: [id, title]
+      properties:
+        id:
+          type: string
+        title:
+          type: string
+
+    CertidaoStatus:
+      type: object
+      required: [valid, validUntil, statusLabel, pendenciasCount]
+      properties:
+        valid:
+          type: boolean
+        validUntil:
+          type: string
+        statusLabel:
+          type: string
+        pendenciasCount:
+          type: integer
+
+    ReadLog:
+      type: object
+      required: [id, infoId, system, systemId, title, date, readAt, userName]
+      properties:
+        id:
+          type: string
+        infoId:
+          type: string
+        system:
+          type: string
+        systemId:
+          type: string
+        title:
+          type: string
+        date:
+          type: string
+        readAt:
+          type: string
+        userName:
+          type: string
+
+    FavoriteLog:
+      type: object
+      required: [id, infoId, type, system, systemId, title, userName]
+      properties:
+        id:
+          type: string
+        infoId:
+          type: string
+        type:
+          type: string
+          enum: [informativo, demanda]
+        system:
+          type: string
+        systemId:
+          type: string
+        title:
+          type: string
+        userName:
+          type: string
+        date:
+          type: ["string", "null"]
+        favoritedAt:
+          type: ["string", "null"]
+
+    DashboardSummary:
+      type: object
+      required: [pendingDemandas, expiredDemandas, unreadInformativos, activeFiscalizacoes]
+      properties:
+        pendingDemandas:
+          type: integer
+        expiredDemandas:
+          type: integer
+        unreadInformativos:
+          type: integer
+        activeFiscalizacoes:
+          type: integer
