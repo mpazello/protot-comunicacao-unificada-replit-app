@@ -13,7 +13,10 @@ if (!SESSION_SECRET) {
 const app: Express = express();
 
 // Trust the first reverse proxy (Replit / any TLS-terminating proxy).
-// Required so Express recognises X-Forwarded-Proto and sets secure cookies correctly.
+// This makes Express use X-Forwarded-Proto when evaluating req.secure,
+// which in turn lets express-session emit the Secure flag on the session
+// cookie even though the Node process itself only sees plain HTTP.
+// Without this setting, secure cookies would never be sent in production.
 app.set("trust proxy", 1);
 
 app.use(
