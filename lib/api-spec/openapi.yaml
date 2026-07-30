@@ -84,6 +84,25 @@ paths:
         "401":
           description: Not authenticated
 
+  /auth/password:
+    patch:
+      operationId: changePassword
+      tags: [auth]
+      summary: Change the current user's password
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ChangePasswordInput"
+      responses:
+        "204":
+          description: Password changed successfully
+        "400":
+          description: Validation error (e.g. new passwords do not match)
+        "401":
+          description: Not authenticated or current password incorrect
+
   /demandas:
     get:
       operationId: listDemandas
@@ -391,6 +410,18 @@ components:
         cpf:
           type: string
         password:
+          type: string
+
+    ChangePasswordInput:
+      type: object
+      required: [currentPassword, newPassword, confirmPassword]
+      properties:
+        currentPassword:
+          type: string
+        newPassword:
+          type: string
+          minLength: 8
+        confirmPassword:
           type: string
 
     User:

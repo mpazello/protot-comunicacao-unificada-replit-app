@@ -9,6 +9,7 @@
 export * from './calendarEvent';
 export * from './calendarEventStatus';
 export * from './certidaoStatus';
+export * from './changePasswordInput';
 export * from './dashboardSummary';
 export * from './demanda';
 export * from './demandaStatus';

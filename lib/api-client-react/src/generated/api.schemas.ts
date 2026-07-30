@@ -14,6 +14,13 @@ export interface LoginInput {
   password: string;
 }
 
+export interface ChangePasswordInput {
+  currentPassword: string;
+  /** @minLength 8 */
+  newPassword: string;
+  confirmPassword: string;
+}
+
 export interface User {
   id: string;
   name: string;

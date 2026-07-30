@@ -11,6 +11,7 @@ import {
   ChevronsLeft,
   ChevronsRight,
   Menu,
+  Settings,
 } from "lucide-react";
 import tceprLogo from "@/assets/tcepr-logo.jpg";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
@@ -26,6 +27,7 @@ const navItems = [
   { href: "/demandas", label: "Demandas", icon: Inbox },
   { href: "/informativos", label: "Informativos", icon: Newspaper },
   { href: "/certidao", label: "Certidão liberatória", icon: FileCheck },
+  { href: "/configuracoes", label: "Configurações", icon: Settings },
 ];
 
 export function Shell({ children }: ShellProps) {

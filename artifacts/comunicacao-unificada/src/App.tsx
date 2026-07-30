@@ -15,6 +15,7 @@ import InformativoDetail from '@/pages/informativo-detail';
 import Calendario from '@/pages/calendario';
 import Certidao from '@/pages/certidao';
 import Favoritos from '@/pages/favoritos';
+import Configuracoes from '@/pages/configuracoes';
 
 const queryClient = new QueryClient({
   defaultOptions: {
@@ -43,6 +44,7 @@ function Router() {
               <Route path="/calendario" component={Calendario} />
               <Route path="/certidao" component={Certidao} />
               <Route path="/favoritos" component={Favoritos} />
+              <Route path="/configuracoes" component={Configuracoes} />
               <Route component={NotFound} />
             </Switch>
           </Shell>

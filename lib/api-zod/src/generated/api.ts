@@ -53,6 +53,22 @@ export const GetCurrentUserResponse = zod.object({
 
 
 /**
+ * @summary Change the current user's password
+ */
+export const changePasswordBodyNewPasswordMin = 8;
+
+
+
+export const ChangePasswordBody = zod.object({
+  "currentPassword": zod.string(),
+  "newPassword": zod.string().min(changePasswordBodyNewPasswordMin),
+  "confirmPassword": zod.string()
+})
+
+export const ChangePasswordResponse = zod.void()
+
+
+/**
  * @summary List all demandas
  */
 export const ListDemandasQueryParams = zod.object({
