@@ -1,10 +1,20 @@
 import express, { type Express } from "express";
 import cors from "cors";
+import session from "express-session";
 import pinoHttp from "pino-http";
 import router from "./routes";
 import { logger } from "./lib/logger";
 
+const SESSION_SECRET = process.env.SESSION_SECRET;
+if (!SESSION_SECRET) {
+  throw new Error("SESSION_SECRET environment variable must be set.");
+}
+
 const app: Express = express();
+
+// Trust the first reverse proxy (Replit / any TLS-terminating proxy).
+// Required so Express recognises X-Forwarded-Proto and sets secure cookies correctly.
+app.set("trust proxy", 1);
 
 app.use(
   pinoHttp({
@@ -25,9 +35,27 @@ app.use(
     },
   }),
 );
-app.use(cors());
+
+// Allow same-origin and proxied requests; credentials (session cookie) included.
+app.use(cors({ origin: true, credentials: true }));
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
+
+app.use(
+  session({
+    secret: SESSION_SECRET,
+    resave: false,
+    saveUninitialized: false,
+    // NOTE: The default MemoryStore is fine for a single-server deployment.
+    // For multi-instance deployments, replace with connect-pg-simple or similar.
+    cookie: {
+      httpOnly: true,
+      secure: process.env.NODE_ENV === "production",
+      sameSite: "lax",
+      maxAge: 8 * 60 * 60 * 1000, // 8 hours
+    },
+  }),
+);
 
 app.use("/api", router);
 

@@ -1,10 +1,11 @@
 import { Router, type IRouter } from "express";
+import { eq } from "drizzle-orm";
+import bcrypt from "bcryptjs";
 import { db, usersTable } from "@workspace/db";
 import { LoginBody, LoginResponse, GetCurrentUserResponse } from "@workspace/api-zod";
 
 const router: IRouter = Router();
 
-// Mock authentication: any non-empty CPF + password logs in as the seeded user.
 router.post("/auth/login", async (req, res): Promise<void> => {
   const parsed = LoginBody.safeParse(req.body);
   if (!parsed.success) {
@@ -12,25 +13,71 @@ router.post("/auth/login", async (req, res): Promise<void> => {
     return;
   }
 
-  const [user] = await db.select().from(usersTable).limit(1);
-  if (!user) {
+  const { cpf, password } = parsed.data;
+
+  const [user] = await db
+    .select()
+    .from(usersTable)
+    .where(eq(usersTable.cpf, cpf));
+
+  if (!user || !user.passwordHash) {
     res.status(401).json({ error: "Credenciais inválidas" });
     return;
   }
 
-  res.json(LoginResponse.parse(user));
+  const valid = await bcrypt.compare(password, user.passwordHash);
+  if (!valid) {
+    res.status(401).json({ error: "Credenciais inválidas" });
+    return;
+  }
+
+  // Regenerate the session ID to prevent session-fixation attacks,
+  // then store the authenticated user in the fresh session.
+  const authedUser = user;
+  req.session.regenerate((err) => {
+    if (err) {
+      res.status(500).json({ error: "Erro ao criar sessão" });
+      return;
+    }
+    req.session.userId = authedUser.id;
+    req.session.save((saveErr) => {
+      if (saveErr) {
+        res.status(500).json({ error: "Erro ao salvar sessão" });
+        return;
+      }
+      res.json(LoginResponse.parse(authedUser));
+    });
+  });
 });
 
-router.post("/auth/logout", async (_req, res): Promise<void> => {
-  res.sendStatus(204);
+router.post("/auth/logout", (req, res): void => {
+  req.session.destroy((err) => {
+    if (err) {
+      res.status(500).json({ error: "Erro ao encerrar sessão" });
+      return;
+    }
+    res.clearCookie("connect.sid");
+    res.sendStatus(204);
+  });
 });
 
-router.get("/auth/me", async (_req, res): Promise<void> => {
-  const [user] = await db.select().from(usersTable).limit(1);
-  if (!user) {
+router.get("/auth/me", async (req, res): Promise<void> => {
+  if (!req.session.userId) {
     res.status(401).json({ error: "Não autenticado" });
     return;
   }
+
+  const [user] = await db
+    .select()
+    .from(usersTable)
+    .where(eq(usersTable.id, req.session.userId));
+
+  if (!user) {
+    req.session.destroy(() => {});
+    res.status(401).json({ error: "Não autenticado" });
+    return;
+  }
+
   res.json(GetCurrentUserResponse.parse(user));
 });
 

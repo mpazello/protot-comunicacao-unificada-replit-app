@@ -8,6 +8,7 @@ export const usersTable = pgTable("users", {
   org: text("org").notNull(),
   cpf: text("cpf").notNull(),
   avatarUrl: text("avatar_url"),
+  passwordHash: text("password_hash"),
   createdAt: timestamp("created_at", { withTimezone: true })
     .notNull()
     .defaultNow(),
@@ -16,6 +17,7 @@ export const usersTable = pgTable("users", {
 export const insertUserSchema = createInsertSchema(usersTable).omit({
   id: true,
   createdAt: true,
+  passwordHash: true,
 });
 export type InsertUser = z.infer<typeof insertUserSchema>;
 export type User = typeof usersTable.$inferSelect;
