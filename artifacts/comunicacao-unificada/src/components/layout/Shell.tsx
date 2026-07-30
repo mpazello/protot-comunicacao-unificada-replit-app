@@ -123,10 +123,11 @@ export function Shell({ children }: ShellProps) {
               key={item.href}
               href={item.href}
               title={collapsed && !mobile ? item.label : undefined}
+              style={isActive ? { background: "#CCE5F3" } : undefined}
               className={`flex items-center gap-3 px-3 py-2 rounded text-sm font-medium transition-colors
                 ${isActive
-                  ? "bg-informative-100 text-primary"
-                  : "text-sidebar-foreground/75 hover:bg-sidebar-accent hover:text-primary"
+                  ? "text-[#003D64]"
+                  : "text-[#003D64]/75 hover:bg-[#E6F2F9] hover:text-[#003D64]"
                 }
                 ${collapsed && !mobile ? "justify-center px-2" : ""}
               `}

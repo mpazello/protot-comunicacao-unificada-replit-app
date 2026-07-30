@@ -1,0 +1,3364 @@
+/* Demanda_vizualização */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+position: absolute;
+width: 1920px;
+height: 896px;
+left: 6760px;
+top: 1735px;
+
+background: #FFFFFF;
+
+
+/* Body */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 32px;
+
+width: 1920px;
+height: 896px;
+
+background: #CBD5E1;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Container */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+
+width: 1856px;
+height: 832px;
+min-height: 832px;
+
+background: #F8FAFC;
+box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.1), 0px 1px 2px -1px rgba(0, 0, 0, 0.1);
+border-radius: 10px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Container */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 256px;
+height: 832px;
+min-height: 832px;
+
+background: #FFFFFF;
+border-right: 1px solid #E2E8F0;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Container */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 16px;
+gap: 16px;
+
+width: 255px;
+height: 832px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Container */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+align-items: center;
+padding: 0px;
+
+width: 223px;
+height: 32px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Container */
+
+width: 90px;
+height: 32px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Container */
+
+position: absolute;
+width: 29px;
+height: 32px;
+left: 0px;
+top: 0px;
+
+
+
+/* Icon */
+
+position: absolute;
+width: 29px;
+height: 32px;
+left: 0px;
+top: 0px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 9.17%;
+right: 3.34%;
+top: 6.28%;
+bottom: 6.3%;
+
+background: #19699C;
+
+
+/* Vector */
+
+position: absolute;
+left: 24.15%;
+right: 0%;
+top: 0%;
+bottom: 45.2%;
+
+background: #4EAADD;
+
+
+/* Vector */
+
+position: absolute;
+left: 27.65%;
+right: 10.57%;
+top: 11.11%;
+bottom: 40.1%;
+
+background: #218FC9;
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 81.89%;
+top: 6.05%;
+bottom: 6.53%;
+
+background: #60C9EF;
+
+
+/* Vector */
+
+position: absolute;
+left: 10.45%;
+right: 69.51%;
+top: 26.59%;
+bottom: 15.96%;
+
+background: #31ABD9;
+
+
+/* Vector */
+
+position: absolute;
+left: 9.22%;
+right: 3.27%;
+top: 66.21%;
+bottom: 0%;
+
+background: #54C6EE;
+
+
+/* Vector */
+
+position: absolute;
+left: 21.46%;
+right: 26.14%;
+top: 68.72%;
+bottom: 11.04%;
+
+background: #26A9D9;
+
+
+/* Container */
+
+position: absolute;
+width: 54.33px;
+height: 13.28px;
+left: 35.67px;
+top: 9.3px;
+
+
+
+/* Icon */
+
+position: absolute;
+width: 54.33px;
+height: 13.28px;
+left: 0px;
+top: 0px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 81.49%;
+top: 1.08%;
+bottom: 1.08%;
+
+background: #05558D;
+
+
+/* Vector */
+
+position: absolute;
+left: 18.44%;
+right: 43.82%;
+top: 0%;
+bottom: 0%;
+
+background: #05558D;
+
+
+/* Vector */
+
+position: absolute;
+left: 61.23%;
+right: 0%;
+top: 1.13%;
+bottom: 1.12%;
+
+background: #2499D5;
+
+
+/* Button */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 20px;
+height: 20px;
+
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Icon */
+
+width: 12px;
+height: 12px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 25%;
+right: 25%;
+top: 25%;
+bottom: 25%;
+
+border: 1px solid #64748B;
+
+
+/* Vector */
+
+position: absolute;
+left: 25%;
+right: 25%;
+top: 25%;
+bottom: 25%;
+
+border: 1px solid #64748B;
+
+
+/* Container */
+
+width: 223px;
+height: 1px;
+
+background: #CBD5E1;
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Button */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 8px;
+
+width: 223px;
+height: 40px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Container */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 30px;
+height: 30px;
+
+background: #E2E8F0;
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Text */
+
+width: 14.72px;
+height: 18px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* TC */
+
+position: absolute;
+width: 15px;
+height: 18px;
+left: 0px;
+top: -1px;
+
+font-family: 'Lato';
+font-style: normal;
+font-weight: 500;
+font-size: 12px;
+line-height: 18px;
+/* idêntico à altura da caixa ou 150% */
+text-align: center;
+text-decoration-line: underline;
+
+color: #475569;
+
+
+
+/* Container */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 2px;
+
+width: 174.11px;
+height: 40px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Paragraph */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 174.11px;
+height: 14px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Thiago Costa */
+
+width: 81px;
+height: 14px;
+
+font-family: 'Lato';
+font-style: normal;
+font-weight: 600;
+font-size: 14px;
+line-height: 14px;
+/* idêntico à altura da caixa ou 100% */
+text-decoration-line: underline;
+
+color: #1E293B;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Paragraph */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 174.11px;
+height: 12px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Gestor de Demandas */
+
+width: 111px;
+height: 12px;
+
+font-family: 'Lato';
+font-style: normal;
+font-weight: 500;
+font-size: 12px;
+line-height: 12px;
+/* idêntico à altura da caixa ou 100% */
+text-decoration-line: underline;
+
+color: #0068AB;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Paragraph */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 174.11px;
+height: 10px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Tribunal de Contas do Estado do Paraná */
+
+width: 175px;
+height: 10px;
+
+font-family: 'Lato';
+font-style: normal;
+font-weight: 500;
+font-size: 10px;
+line-height: 10px;
+/* idêntico à altura da caixa ou 100% */
+text-decoration-line: underline;
+
+color: #64748B;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Container */
+
+width: 223px;
+height: 1px;
+
+background: #CBD5E1;
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Navigation */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 4px;
+
+width: 223px;
+height: 605px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 4;
+flex-grow: 605;
+
+
+/* Button */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 8px;
+gap: 8px;
+
+width: 223px;
+height: 32px;
+
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Icon */
+
+width: 16px;
+height: 16px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 37.5%;
+right: 37.5%;
+top: 50%;
+bottom: 12.5%;
+
+border: 1.2px solid #0068AB;
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 8.34%;
+bottom: 12.5%;
+
+border: 1.2px solid #0068AB;
+
+
+/* Text */
+
+width: 32.98px;
+height: 14px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Inicio */
+
+position: absolute;
+width: 34px;
+height: 14px;
+left: 0px;
+top: 0px;
+
+font-family: 'Lato';
+font-style: normal;
+font-weight: 500;
+font-size: 14px;
+line-height: 14px;
+/* idêntico à altura da caixa ou 100% */
+text-decoration-line: underline;
+
+color: #003D64;
+
+
+
+/* Button */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 8px;
+gap: 8px;
+
+width: 223px;
+height: 32px;
+
+background: #CCE5F3;
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Icon */
+
+width: 16px;
+height: 16px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 33.33%;
+right: 33.34%;
+top: 8.33%;
+bottom: 75%;
+
+border: 1.2px solid #0068AB;
+
+
+/* Vector */
+
+position: absolute;
+left: 16.67%;
+right: 16.66%;
+top: 16.67%;
+bottom: 8.33%;
+
+border: 1.2px solid #0068AB;
+
+
+/* Vector */
+
+position: absolute;
+left: 50%;
+right: 33.33%;
+top: 45.83%;
+bottom: 54.17%;
+
+border: 1.2px solid #0068AB;
+
+
+/* Vector */
+
+position: absolute;
+left: 50%;
+right: 33.33%;
+top: 66.67%;
+bottom: 33.33%;
+
+border: 1.2px solid #0068AB;
+
+
+/* Vector */
+
+position: absolute;
+left: 33.33%;
+right: 66.63%;
+top: 45.83%;
+bottom: 54.17%;
+
+border: 1.2px solid #0068AB;
+
+
+/* Vector */
+
+position: absolute;
+left: 33.33%;
+right: 66.63%;
+top: 66.67%;
+bottom: 33.33%;
+
+border: 1.2px solid #0068AB;
+
+
+/* Text */
+
+width: 65.09px;
+height: 14px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Demandas */
+
+position: absolute;
+width: 66px;
+height: 14px;
+left: 0px;
+top: 0px;
+
+font-family: 'Lato';
+font-style: normal;
+font-weight: 500;
+font-size: 14px;
+line-height: 14px;
+/* idêntico à altura da caixa ou 100% */
+text-decoration-line: underline;
+
+color: #003D64;
+
+
+
+/* Button */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 8px;
+gap: 8px;
+
+width: 223px;
+height: 32px;
+
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Icon */
+
+width: 16px;
+height: 16px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 8.33%;
+right: 8.33%;
+top: 8.33%;
+bottom: 12.2%;
+
+border: 1.2px solid #0068AB;
+
+
+/* Text */
+
+width: 56.14px;
+height: 14px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Favoritos */
+
+position: absolute;
+width: 57px;
+height: 14px;
+left: 0px;
+top: 0px;
+
+font-family: 'Lato';
+font-style: normal;
+font-weight: 500;
+font-size: 14px;
+line-height: 14px;
+/* idêntico à altura da caixa ou 100% */
+text-decoration-line: underline;
+
+color: #003D64;
+
+
+
+/* Button */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 8px;
+gap: 8px;
+
+width: 223px;
+height: 32px;
+
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Icon */
+
+width: 16px;
+height: 16px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 12.5%;
+bottom: 12.5%;
+
+border: 1.2px solid #0068AB;
+
+
+/* Text */
+
+width: 89.25px;
+height: 14px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Comunicações */
+
+position: absolute;
+width: 90px;
+height: 14px;
+left: 0px;
+top: 0px;
+
+font-family: 'Lato';
+font-style: normal;
+font-weight: 500;
+font-size: 14px;
+line-height: 14px;
+/* idêntico à altura da caixa ou 100% */
+text-decoration-line: underline;
+
+color: #003D64;
+
+
+
+/* Button */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 8px;
+gap: 8px;
+
+width: 223px;
+height: 32px;
+
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+
+/* Icon */
+
+width: 16px;
+height: 16px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 8.33%;
+right: 8.34%;
+top: 8.33%;
+bottom: 8.34%;
+
+border: 1.2px solid #0068AB;
+
+
+/* Vector */
+
+position: absolute;
+left: 50%;
+right: 33.33%;
+top: 25%;
+bottom: 41.67%;
+
+border: 1.2px solid #0068AB;
+
+
+/* Text */
+
+width: 69.36px;
+height: 14px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Certidão Liberatória */
+
+position: absolute;
+width: 124px;
+height: 14px;
+left: 0px;
+top: 0px;
+
+font-family: 'Lato';
+font-style: normal;
+font-weight: 500;
+font-size: 14px;
+line-height: 14px;
+/* idêntico à altura da caixa ou 100% */
+text-decoration-line: underline;
+
+color: #003D64;
+
+
+
+/* Container */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 8px 0px 0px;
+
+width: 223px;
+height: 41px;
+
+border-top: 1px solid #E2E8F0;
+
+/* Auto layout por dentro */
+flex: none;
+order: 5;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Button */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 8px;
+gap: 8px;
+
+width: 223px;
+height: 32px;
+
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Icon */
+
+width: 16px;
+height: 16px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 62.5%;
+top: 12.5%;
+bottom: 12.5%;
+
+border: 1.2px solid #0068AB;
+
+
+/* Vector */
+
+position: absolute;
+left: 66.67%;
+right: 12.5%;
+top: 29.17%;
+bottom: 29.16%;
+
+border: 1.2px solid #0068AB;
+
+
+/* Vector */
+
+position: absolute;
+left: 37.5%;
+right: 12.5%;
+top: 50%;
+bottom: 50%;
+
+border: 1.2px solid #0068AB;
+
+
+/* Text */
+
+width: 22.92px;
+height: 14px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Sair */
+
+position: absolute;
+width: 24px;
+height: 14px;
+left: 0px;
+top: 0px;
+
+font-family: 'Lato';
+font-style: normal;
+font-weight: 500;
+font-size: 14px;
+line-height: 14px;
+/* idêntico à altura da caixa ou 100% */
+text-decoration-line: underline;
+
+color: #003D64;
+
+
+
+/* Container */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 16px;
+gap: 24px;
+
+width: 1600px;
+height: 611.38px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 1600;
+
+
+/* Container */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 16px;
+
+width: 1568px;
+height: 53px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Container */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 4px;
+
+width: 1459.25px;
+height: 53px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 1459;
+
+
+/* Paragraph */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 1459.25px;
+height: 24px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* CENTRAL DE COMUNICAÇÃO UNIFICADA */
+
+width: 470px;
+height: 24px;
+
+font-family: 'Lato';
+font-style: normal;
+font-weight: 600;
+font-size: 24px;
+line-height: 24px;
+/* idêntico à altura da caixa ou 100% */
+text-decoration-line: underline;
+
+color: #005086;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Container */
+
+width: 1459.25px;
+height: 25px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Button */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 6px 8px;
+gap: 6px;
+
+position: absolute;
+width: 65.62px;
+height: 25px;
+left: 0px;
+top: 0px;
+
+background: #E6F2F9;
+border-radius: 4px;
+
+
+/* Icon */
+
+width: 13px;
+height: 13px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 37.5%;
+right: 37.5%;
+top: 50%;
+bottom: 12.5%;
+
+border: 0.975px solid #0068AB;
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 8.34%;
+bottom: 12.5%;
+
+border: 0.975px solid #0068AB;
+
+
+/* Text */
+
+width: 30.62px;
+height: 13px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Inicio */
+
+position: absolute;
+width: 31px;
+height: 13px;
+left: 0px;
+top: -1px;
+
+font-family: 'Lato';
+font-style: normal;
+font-weight: 500;
+font-size: 13px;
+line-height: 13px;
+/* idêntico à altura da caixa ou 100% */
+text-align: center;
+text-decoration-line: underline;
+
+color: #0068AB;
+
+
+
+/* Icon */
+
+position: absolute;
+width: 13px;
+height: 13px;
+left: 69.62px;
+top: 6px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 37.5%;
+right: 37.5%;
+top: 25%;
+bottom: 25%;
+
+border: 1.08333px solid #94A3B8;
+
+
+/* Button */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 6px 8px;
+gap: 6px;
+
+position: absolute;
+width: 76.44px;
+height: 25px;
+left: 86.62px;
+top: 0px;
+
+border-radius: 4px;
+
+
+/* Text */
+
+width: 60.44px;
+height: 13px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Demandas */
+
+position: absolute;
+width: 61px;
+height: 13px;
+left: 0px;
+top: -1px;
+
+font-family: 'Lato';
+font-style: normal;
+font-weight: 500;
+font-size: 13px;
+line-height: 13px;
+/* idêntico à altura da caixa ou 100% */
+text-align: center;
+text-decoration-line: underline;
+
+color: #64748B;
+
+
+
+/* Icon */
+
+position: absolute;
+width: 13px;
+height: 13px;
+left: 167.06px;
+top: 6px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 37.5%;
+right: 37.5%;
+top: 25%;
+bottom: 25%;
+
+border: 1.08333px solid #94A3B8;
+
+
+/* Text */
+
+position: absolute;
+width: 58.33px;
+max-width: 200px;
+height: 13px;
+left: 184.06px;
+top: 6px;
+
+
+
+/* SGA 8357 */
+
+position: absolute;
+width: 59px;
+height: 13px;
+left: 0px;
+top: -1px;
+
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 13px;
+/* idêntico à altura da caixa ou 100% */
+text-decoration-line: underline;
+
+color: #64748B;
+
+
+
+/* Button */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 8px 16px;
+gap: 8px;
+
+width: 92.75px;
+height: 40px;
+
+border: 1px solid #0068AB;
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Icon */
+
+width: 14px;
+height: 14px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 20.83%;
+right: 50%;
+top: 20.84%;
+bottom: 20.83%;
+
+border: 1.05px solid #0068AB;
+
+
+/* Vector */
+
+position: absolute;
+left: 20.83%;
+right: 20.83%;
+top: 50%;
+bottom: 50%;
+
+border: 1.05px solid #0068AB;
+
+
+/* Text */
+
+width: 36.75px;
+height: 14px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Voltar */
+
+position: absolute;
+width: 37px;
+height: 14px;
+left: 0px;
+top: 0px;
+
+font-family: 'Lato';
+font-style: normal;
+font-weight: 500;
+font-size: 14px;
+line-height: 14px;
+/* idêntico à altura da caixa ou 100% */
+text-align: center;
+text-decoration-line: underline;
+
+color: #0068AB;
+
+
+
+/* Container */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 1568px;
+height: 502.38px;
+
+background: #FFFFFF;
+border: 1px solid #E5E7EB;
+box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.1), 0px 1px 2px -1px rgba(0, 0, 0, 0.1);
+border-radius: 10px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Container */
+
+width: 1566px;
+height: 6px;
+
+background: #F0B100;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Container */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 24px;
+gap: 20px;
+
+width: 1566px;
+height: 496px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Container */
+
+width: 1518px;
+height: 29.5px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Text */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 4px 10px;
+gap: 6px;
+
+position: absolute;
+width: 97px;
+height: 28px;
+left: 0px;
+top: 1px;
+
+background: #E6F2F9;
+border-radius: 4px;
+
+
+/* Icon */
+
+width: 12px;
+height: 12px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 16.67%;
+right: 16.67%;
+top: 37.5%;
+bottom: 62.5%;
+
+border: 1.25px solid #0068AB;
+
+
+/* Vector */
+
+position: absolute;
+left: 16.67%;
+right: 16.67%;
+top: 62.5%;
+bottom: 37.5%;
+
+border: 1.25px solid #0068AB;
+
+
+/* Vector */
+
+position: absolute;
+left: 33.33%;
+right: 58.33%;
+top: 12.5%;
+bottom: 12.5%;
+
+border: 1.25px solid #0068AB;
+
+
+/* Vector */
+
+position: absolute;
+left: 58.33%;
+right: 33.33%;
+top: 12.5%;
+bottom: 12.5%;
+
+border: 1.25px solid #0068AB;
+
+
+/* SGA 8357 */
+
+width: 59px;
+height: 20px;
+
+font-family: 'Lato';
+font-style: normal;
+font-weight: 600;
+font-size: 13px;
+line-height: 20px;
+/* idêntico à altura da caixa ou 150% */
+text-decoration-line: underline;
+
+color: #0068AB;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Text */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 4px 10px;
+gap: 4px;
+
+position: absolute;
+width: 124px;
+height: 28px;
+left: 104.28px;
+top: 1px;
+
+background: #FFF8E6;
+border-radius: 4px;
+
+
+/* Icon */
+
+width: 12px;
+height: 12px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 8.33%;
+right: 8.33%;
+top: 8.33%;
+bottom: 8.33%;
+
+border: 1px solid #F0B100;
+
+
+/* Vector */
+
+position: absolute;
+left: 50%;
+right: 33.33%;
+top: 25%;
+bottom: 41.67%;
+
+border: 1px solid #F0B100;
+
+
+/* Em Andamento */
+
+width: 88px;
+height: 20px;
+
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 20px;
+/* idêntico à altura da caixa ou 150% */
+text-decoration-line: underline;
+
+color: #F0B100;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Text */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 4px 10px;
+gap: 4px;
+
+position: absolute;
+width: 81px;
+height: 28px;
+left: 235.69px;
+top: 1px;
+
+background: #E6FAF0;
+border-radius: 4px;
+
+
+/* Icon */
+
+width: 12px;
+height: 12px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 8.34%;
+right: 8.33%;
+top: 8.32%;
+bottom: 8.35%;
+
+border: 1px solid #00C950;
+
+
+/* Vector */
+
+position: absolute;
+left: 37.5%;
+right: 8.33%;
+top: 16.67%;
+bottom: 41.67%;
+
+border: 1px solid #00C950;
+
+
+/* Vigente */
+
+width: 45px;
+height: 20px;
+
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 20px;
+/* idêntico à altura da caixa ou 150% */
+text-decoration-line: underline;
+
+color: #00C950;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Text */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 4px 10px;
+gap: 4px;
+
+position: absolute;
+width: 117px;
+height: 28px;
+left: 323.8px;
+top: 1px;
+
+background: #EBF3FF;
+border-radius: 4px;
+
+
+/* Icon */
+
+width: 12px;
+height: 12px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 20.83%;
+right: 20.83%;
+top: 12.5%;
+bottom: 12.5%;
+
+border: 1px solid #2B7FFF;
+
+
+/* Pode ser salva */
+
+width: 81px;
+height: 20px;
+
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 20px;
+/* idêntico à altura da caixa ou 150% */
+text-decoration-line: underline;
+
+color: #2B7FFF;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Text */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 4px 10px;
+gap: 4px;
+
+position: absolute;
+width: 64px;
+height: 30px;
+left: 448.58px;
+top: 0px;
+
+background: #F1F5F9;
+border: 1px solid #E2E8F0;
+border-radius: 4px;
+
+
+/* Icon */
+
+width: 12px;
+height: 12px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 8.23%;
+right: 79.58%;
+top: 20.42%;
+bottom: 20.42%;
+
+border: 0.9px solid #475569;
+
+
+/* Vector */
+
+position: absolute;
+left: 25.31%;
+right: 67.5%;
+top: 32.08%;
+bottom: 32.5%;
+
+border: 0.9px solid #475569;
+
+
+/* Vector */
+
+position: absolute;
+left: 41.67%;
+right: 41.67%;
+top: 41.67%;
+bottom: 41.67%;
+
+border: 0.9px solid #475569;
+
+
+/* Vector */
+
+position: absolute;
+left: 67.5%;
+right: 25.32%;
+top: 32.5%;
+bottom: 32.08%;
+
+border: 0.9px solid #475569;
+
+
+/* Vector */
+
+position: absolute;
+left: 79.58%;
+right: 8.23%;
+top: 20.42%;
+bottom: 20.83%;
+
+border: 0.9px solid #475569;
+
+
+/* SGA */
+
+width: 26px;
+height: 20px;
+
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 20px;
+/* idêntico à altura da caixa ou 150% */
+text-decoration-line: underline;
+
+color: #475569;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Text */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 4px 10px;
+gap: 4px;
+
+position: absolute;
+width: 83px;
+height: 28px;
+left: 519.86px;
+top: 1px;
+
+background: #FFF8E6;
+border-radius: 4px;
+
+
+/* Icon */
+
+width: 12px;
+height: 12px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 8.33%;
+right: 8.33%;
+top: 8.33%;
+bottom: 12.2%;
+
+background: #F0B100;
+
+
+/* Favorito */
+
+width: 47px;
+height: 20px;
+
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 20px;
+/* idêntico à altura da caixa ou 150% */
+text-decoration-line: underline;
+
+color: #F0B100;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Paragraph */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px 0px 4px;
+
+width: 1518px;
+height: 35px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Requerimento de Análise Técnica de Aposentadoria */
+
+width: 500px;
+height: 31px;
+
+font-family: 'Lato';
+font-style: normal;
+font-weight: 700;
+font-size: 22px;
+line-height: 30px;
+/* idêntico à altura da caixa ou 138% */
+text-decoration-line: underline;
+
+color: #25314D;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Container */
+
+box-sizing: border-box;
+
+width: 1518px;
+height: 120.5px;
+
+background: #F8FAFC;
+border: 1px solid #E2E8F0;
+border-radius: 8px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Container */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 12px;
+
+position: absolute;
+width: 734px;
+height: 36px;
+left: 17px;
+top: 17px;
+
+
+
+/* Container */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 8px;
+
+width: 32px;
+height: 32px;
+
+background: #E6F2F9;
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Icon */
+
+width: 16px;
+height: 16px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 20.83%;
+right: 20.84%;
+top: 62.5%;
+bottom: 12.5%;
+
+border: 1.2px solid #0068AB;
+
+
+/* Vector */
+
+position: absolute;
+left: 33.33%;
+right: 33.34%;
+top: 12.5%;
+bottom: 54.17%;
+
+border: 1.2px solid #0068AB;
+
+
+/* Container */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 149.36px;
+height: 36px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Paragraph */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 149.36px;
+height: 12px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Requerente */
+
+width: 61px;
+height: 12px;
+
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 12px;
+/* idêntico à altura da caixa ou 100% */
+text-decoration-line: underline;
+
+color: #64748B;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Paragraph */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 4px 0px 0px;
+
+width: 149.36px;
+height: 24px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Márcia Pereira da Costa */
+
+width: 147px;
+height: 20px;
+
+font-family: 'Lato';
+font-style: normal;
+font-weight: 600;
+font-size: 14px;
+line-height: 19px;
+/* idêntico à altura da caixa ou 138% */
+text-decoration-line: underline;
+
+color: #25314D;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Container */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 12px;
+
+position: absolute;
+width: 734px;
+height: 36px;
+left: 767px;
+top: 17px;
+
+
+
+/* Container */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 8px;
+
+width: 32px;
+height: 32px;
+
+background: #E6F2F9;
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Icon */
+
+width: 16px;
+height: 16px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 16.67%;
+right: 16.66%;
+top: 8.33%;
+bottom: 8.34%;
+
+border: 1.2px solid #0068AB;
+
+
+/* Vector */
+
+position: absolute;
+left: 37.5%;
+right: 37.5%;
+top: 29.17%;
+bottom: 45.83%;
+
+border: 1.2px solid #0068AB;
+
+
+/* Container */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 247.55px;
+height: 36px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Paragraph */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 247.55px;
+height: 12px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Setor Responsável */
+
+width: 97px;
+height: 12px;
+
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 12px;
+/* idêntico à altura da caixa ou 100% */
+text-decoration-line: underline;
+
+color: #64748B;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Paragraph */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 4px 0px 0px;
+
+width: 247.55px;
+height: 24px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Diretoria de Fiscalização Previdenciária */
+
+width: 242px;
+height: 20px;
+
+font-family: 'Lato';
+font-style: normal;
+font-weight: 600;
+font-size: 14px;
+line-height: 19px;
+/* idêntico à altura da caixa ou 138% */
+text-decoration-line: underline;
+
+color: #25314D;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Container */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 12px;
+
+position: absolute;
+width: 734px;
+height: 36px;
+left: 17px;
+top: 68.25px;
+
+
+
+/* Container */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 8px;
+
+width: 32px;
+height: 32px;
+
+background: #E6FAF0;
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Icon */
+
+width: 16px;
+height: 16px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 16.67%;
+bottom: 8.33%;
+
+border: 1.2px solid #00C950;
+
+
+/* Vector */
+
+position: absolute;
+left: 66.67%;
+right: 33.33%;
+top: 8.33%;
+bottom: 75%;
+
+border: 1.2px solid #00C950;
+
+
+/* Vector */
+
+position: absolute;
+left: 33.33%;
+right: 66.67%;
+top: 8.33%;
+bottom: 75%;
+
+border: 1.2px solid #00C950;
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 66.67%;
+top: 41.67%;
+bottom: 58.33%;
+
+border: 1.2px solid #00C950;
+
+
+/* Vector */
+
+position: absolute;
+left: 66.67%;
+right: 27.08%;
+top: 58.33%;
+bottom: 27.09%;
+
+border: 1.2px solid #00C950;
+
+
+/* Vector */
+
+position: absolute;
+left: 41.67%;
+right: 8.33%;
+top: 41.67%;
+bottom: 8.33%;
+
+border: 1.2px solid #00C950;
+
+
+/* Container */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 190.78px;
+height: 36px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Paragraph */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 190.78px;
+height: 12px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Prazo Final */
+
+width: 58px;
+height: 12px;
+
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 12px;
+/* idêntico à altura da caixa ou 100% */
+text-decoration-line: underline;
+
+color: #64748B;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Paragraph */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 4px 0px 0px;
+
+width: 190.78px;
+height: 24px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* 15/06/2026 — 5 dias restantes */
+
+width: 193px;
+height: 20px;
+
+font-family: 'Lato';
+font-style: normal;
+font-weight: 600;
+font-size: 14px;
+line-height: 19px;
+/* idêntico à altura da caixa ou 138% */
+text-decoration-line: underline;
+
+color: #25314D;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Container */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 12px;
+
+position: absolute;
+width: 734px;
+height: 36px;
+left: 767px;
+top: 68.25px;
+
+
+
+/* Container */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 8px;
+
+width: 32px;
+height: 32px;
+
+background: #E6F2F9;
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Icon */
+
+width: 16px;
+height: 16px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 16.67%;
+right: 16.66%;
+top: 8.33%;
+bottom: 8.34%;
+
+border: 1.2px solid #0068AB;
+
+
+/* Vector */
+
+position: absolute;
+left: 58.33%;
+right: 16.67%;
+top: 8.33%;
+bottom: 66.67%;
+
+border: 1.2px solid #0068AB;
+
+
+/* Vector */
+
+position: absolute;
+left: 33.33%;
+right: 58.34%;
+top: 37.5%;
+bottom: 62.5%;
+
+border: 1.2px solid #0068AB;
+
+
+/* Vector */
+
+position: absolute;
+left: 33.33%;
+right: 33.34%;
+top: 54.17%;
+bottom: 45.83%;
+
+border: 1.2px solid #0068AB;
+
+
+/* Vector */
+
+position: absolute;
+left: 33.33%;
+right: 33.34%;
+top: 70.83%;
+bottom: 29.17%;
+
+border: 1.2px solid #0068AB;
+
+
+/* Container */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 88.19px;
+height: 36px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Paragraph */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 88.19px;
+height: 12px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Data de Ingresso */
+
+width: 89px;
+height: 12px;
+
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 12px;
+/* idêntico à altura da caixa ou 100% */
+text-decoration-line: underline;
+
+color: #64748B;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Paragraph */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 4px 0px 0px;
+
+width: 88.19px;
+height: 24px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* 10/05/2026 */
+
+width: 78px;
+height: 20px;
+
+font-family: 'Lato';
+font-style: normal;
+font-weight: 600;
+font-size: 14px;
+line-height: 19px;
+/* idêntico à altura da caixa ou 138% */
+text-decoration-line: underline;
+
+color: #25314D;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Container */
+
+width: 1518px;
+height: 1px;
+
+background: #E2E8F0;
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Container */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 1518px;
+height: 110px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 4;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Paragraph */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 1518px;
+height: 24px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Descrição da Demanda */
+
+width: 164px;
+height: 24px;
+
+font-family: 'Lato';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 24px;
+/* idêntico à altura da caixa ou 150% */
+text-decoration-line: underline;
+
+color: #25314D;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Paragraph */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 12px 0px 0px;
+
+width: 1518px;
+height: 86px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* A data de ingresso no serviço público em 01/06/200 */
+
+width: 1518px;
+height: 74px;
+
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 15px;
+line-height: 24px;
+/* ou 162% */
+
+color: #4A5565;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Container */
+
+box-sizing: border-box;
+
+width: 1518px;
+height: 52px;
+
+border-top: 1px solid #E2E8F0;
+
+/* Auto layout por dentro */
+flex: none;
+order: 5;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Button */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 10px 20px;
+gap: 8px;
+
+position: absolute;
+width: 162.2px;
+height: 41px;
+left: 0px;
+top: 9px;
+
+background: #0068AB;
+border-radius: 4px;
+
+
+/* Icon */
+
+width: 15px;
+height: 15px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 20.83%;
+right: 20.83%;
+top: 12.5%;
+bottom: 12.5%;
+
+border: 1.25px solid #FFFFFF;
+
+
+/* Text */
+
+width: 99.2px;
+height: 21px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Salvar Demanda */
+
+position: absolute;
+width: 100px;
+height: 21px;
+left: 0px;
+top: 0px;
+
+font-family: 'Lato';
+font-style: normal;
+font-weight: 500;
+font-size: 14px;
+line-height: 21px;
+/* idêntico à altura da caixa ou 150% */
+text-align: center;
+text-decoration-line: underline;
+
+color: #FFFFFF;
+
+
+
+/* Button */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 10px 20px;
+gap: 8px;
+
+position: absolute;
+width: 219px;
+height: 43px;
+left: 174px;
+top: 9px;
+
+border: 1px solid #0068AB;
+border-radius: 4px;
+
+
+/* Icon */
+
+width: 15px;
+height: 15px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 16.67%;
+right: 16.67%;
+top: 8.33%;
+bottom: 8.33%;
+
+border: 1.125px solid #0068AB;
+
+
+/* Vector */
+
+position: absolute;
+left: 58.33%;
+right: 16.67%;
+top: 8.33%;
+bottom: 66.67%;
+
+border: 1.125px solid #0068AB;
+
+
+/* Vector */
+
+position: absolute;
+left: 33.33%;
+right: 58.33%;
+top: 37.5%;
+bottom: 62.5%;
+
+border: 1.125px solid #0068AB;
+
+
+/* Vector */
+
+position: absolute;
+left: 33.33%;
+right: 33.33%;
+top: 54.17%;
+bottom: 45.83%;
+
+border: 1.125px solid #0068AB;
+
+
+/* Vector */
+
+position: absolute;
+left: 33.33%;
+right: 33.33%;
+top: 70.83%;
+bottom: 29.17%;
+
+border: 1.125px solid #0068AB;
+
+
+/* Text */
+
+width: 164px;
+height: 21px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Abrir demanda no CACO */
+
+position: absolute;
+width: 208px;
+height: 21px;
+left: -29px;
+top: 0px;
+
+font-family: 'Lato';
+font-style: normal;
+font-weight: 500;
+font-size: 14px;
+line-height: 21px;
+/* idêntico à altura da caixa ou 150% */
+text-align: center;
+text-decoration-line: underline;
+
+color: #0068AB;
+
+
+
+/* Button */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 10px 20px;
+gap: 8px;
+
+position: absolute;
+width: 160.08px;
+height: 43px;
+left: 1357.92px;
+top: 9px;
+
+border: 1px solid #E2E8F0;
+border-radius: 4px;
+
+
+/* Icon */
+
+width: 15px;
+height: 15px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 20.83%;
+right: 50%;
+top: 20.83%;
+bottom: 20.83%;
+
+border: 1.125px solid #64748B;
+
+
+/* Vector */
+
+position: absolute;
+left: 20.83%;
+right: 20.83%;
+top: 50%;
+bottom: 50%;
+
+border: 1.125px solid #64748B;
+
+
+/* Text */
+
+width: 95.08px;
+height: 21px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Voltar para lista */
+
+position: absolute;
+width: 96px;
+height: 21px;
+left: 0px;
+top: 0px;
+
+font-family: 'Lato';
+font-style: normal;
+font-weight: 500;
+font-size: 14px;
+line-height: 21px;
+/* idêntico à altura da caixa ou 150% */
+text-align: center;
+text-decoration-line: underline;
+
+color: #64748B;
+
