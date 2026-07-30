@@ -1,9 +1,11 @@
 import express, { type Express } from "express";
 import cors from "cors";
 import session from "express-session";
+import ConnectPgSimple from "connect-pg-simple";
 import pinoHttp from "pino-http";
 import router from "./routes";
 import { logger } from "./lib/logger";
+import { pool } from "@workspace/db";
 
 const SESSION_SECRET = process.env.SESSION_SECRET;
 if (!SESSION_SECRET) {
@@ -35,31 +37,6 @@ app.use(
           statusCode: res.statusCode,
         };
       },
-    },
-  }),
-);
 
-// Allow same-origin and proxied requests; credentials (session cookie) included.
-app.use(cors({ origin: true, credentials: true }));
-app.use(express.json());
-app.use(express.urlencoded({ extended: true }));
-
-app.use(
-  session({
-    secret: SESSION_SECRET,
-    resave: false,
-    saveUninitialized: false,
-    // NOTE: The default MemoryStore is fine for a single-server deployment.
-    // For multi-instance deployments, replace with connect-pg-simple or similar.
-    cookie: {
-      httpOnly: true,
-      secure: process.env.NODE_ENV === "production",
-      sameSite: "lax",
-      maxAge: 8 * 60 * 60 * 1000, // 8 hours
-    },
-  }),
-);
-
-app.use("/api", router);
-
+const PgSession = ConnectPgSimple(session);
 export default app;
