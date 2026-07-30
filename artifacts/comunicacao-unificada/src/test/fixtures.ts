@@ -91,6 +91,13 @@ export const mockCertidaoStatus: CertidaoStatus = {
   pendenciasCount: 0,
 };
 
+export const mockCertidaoStatusIrregular: CertidaoStatus = {
+  valid: false,
+  validUntil: "2026-07-01",
+  statusLabel: "Irregular – pendências ativas",
+  pendenciasCount: 3,
+};
+
 export const mockHealthStatus: HealthStatus = {
   status: "ok",
 };

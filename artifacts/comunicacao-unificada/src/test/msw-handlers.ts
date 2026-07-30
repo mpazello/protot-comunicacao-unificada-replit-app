@@ -57,6 +57,22 @@ export const handlers = [
     if (params.id === mockInformativo.id) return HttpResponse.json(mockInformativo);
     return new HttpResponse(null, { status: 404 });
   }),
+  // Mark as read (POST) and unread (DELETE) — both return the updated Informativo.
+  http.post(`${BASE}/api/informativos/:id/read`, ({ params }) => {
+    if (params.id === mockInformativo.id)
+      return HttpResponse.json({ ...mockInformativo, read: true });
+    return new HttpResponse(null, { status: 404 });
+  }),
+  http.delete(`${BASE}/api/informativos/:id/read`, ({ params }) => {
+    if (params.id === mockInformativo.id)
+      return HttpResponse.json({ ...mockInformativo, read: false });
+    return new HttpResponse(null, { status: 404 });
+  }),
+  http.post(`${BASE}/api/informativos/:id/favorite`, ({ params }) => {
+    if (params.id === mockInformativo.id)
+      return HttpResponse.json({ ...mockInformativo, isFavorite: !mockInformativo.isFavorite });
+    return new HttpResponse(null, { status: 404 });
+  }),
 
   // ── Calendar events ───────────────────────────────────────────────────────
   http.get(`${BASE}/api/calendar-events`, () => HttpResponse.json([])),
