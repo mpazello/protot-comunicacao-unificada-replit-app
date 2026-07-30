@@ -1,6 +1,6 @@
-# [Project name]
+# Comunicação Unificada TCE-PR
 
-_Replace the heading above with the project's name, and this line with one sentence describing what this app does for users._
+Portal centralizado de comunicação do TCE-PR: demandas, informativos e certidões liberatórias em um único lugar.
 
 ## Run & Operate
 
@@ -10,6 +10,16 @@ _Replace the heading above with the project's name, and this line with one sente
 - `pnpm --filter @workspace/api-spec run codegen` — regenerate API hooks and Zod schemas from the OpenAPI spec
 - `pnpm --filter @workspace/db run push` — push DB schema changes (dev only)
 - Required env: `DATABASE_URL` — Postgres connection string
+
+## GitHub Sync
+
+After each design sprint or feature merge, push the current work to GitHub with:
+
+```bash
+./scripts/sync-to-github.sh "feat: <short description>"
+```
+
+The script stages all changes, commits (with a timestamped default message if none is given), and pushes to `origin/main`. Run it from the workspace root. It is idempotent — if there is nothing new to commit, it skips straight to the push.
 
 ## Stack
 
