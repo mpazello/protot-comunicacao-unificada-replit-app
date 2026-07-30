@@ -1,65 +1,63 @@
 /**
  * Integration test: Demanda detail page
  *
- * Verifies that when the React Query cache holds a Demanda shaped exactly like
- * the OpenAPI spec schema, the detail page renders the correct field values.
+ * Exercises the full path:
+ *   MSW handler → customFetch → React Query → component render
  *
- * Why pre-seed before render:
- *   React Query v5 observer subscriptions and React 18 concurrent rendering
- *   can make post-render setQueryData unreliable in tests.  Pre-seeding the
- *   QueryClient before the component mounts guarantees the component sees
- *   data on its very first render pass.
+ * Tests render DemandaDetail with a fresh (empty) QueryClient.  React Query
+ * fetches data on mount; MSW intercepts the request and returns a fixture
+ * payload typed against the generated OpenAPI Demanda schema.  Assertions use
+ * `findBy*` (async) so they wait for React Query to commit the response and
+ * trigger a re-render before checking the DOM.
  *
  * Spec-contract enforcement:
  *   `mockDemanda` in fixtures.ts is annotated with the generated `Demanda`
  *   TypeScript type.  If the spec renames or removes a required field the
  *   regenerated type causes a compile error — catching the mismatch before a
  *   broken build reaches production.
+ *
+ *   Because these tests exercise the real fetch path, a bug in customFetch or
+ *   a malformed MSW response body would also be caught here (not just at the
+ *   raw-fetch layer tested by msw-sanity.test.ts).
+ *
+ * Async pattern:
+ *   `findBy*` internally calls `waitFor`, which wraps each poll in `act()`.
+ *   Each `act()` flush lets React commit any pending state updates, including
+ *   the re-render triggered by React Query after MSW returns the response.
+ *   See render-utils.tsx for a full explanation.
  */
 import { describe, it, expect } from "vitest";
 import { screen } from "@testing-library/react";
-import { QueryClient } from "@tanstack/react-query";
 import { http, HttpResponse } from "msw";
 import { server } from "../test/msw-server";
-import { getGetDemandaQueryKey } from "@workspace/api-client-react";
 import { renderWithProviders } from "../test/render-utils";
 import { mockDemanda } from "../test/fixtures";
 import DemandaDetail from "../pages/demanda-detail";
 
-/** Build a QueryClient pre-seeded with the demanda the detail page will display. */
-function buildSeededClient(demandaId: string) {
-  const qc = new QueryClient({
-    defaultOptions: { queries: { retry: false, refetchOnWindowFocus: false } },
-  });
-  // useGetDemanda(id) → key ['/api/demandas/<id>']
-  qc.setQueryData(getGetDemandaQueryKey(demandaId), mockDemanda);
-  return qc;
-}
-
 describe("Demanda detail page", () => {
-  it("renders required Demanda fields from the spec", () => {
+  it("renders required Demanda fields from the spec", async () => {
     renderWithProviders(<DemandaDetail />, {
       initialPath: `/demandas/${mockDemanda.id}`,
-      queryClient: buildSeededClient(mockDemanda.id),
     });
 
+    // findByText waits (via act-wrapped waitFor) for React Query to fetch from
+    // MSW and re-render the component with real data — no cache pre-seeding.
     // Required spec fields: title, author, entity, summary, status.
-    expect(screen.getByText(mockDemanda.title)).toBeInTheDocument();
+    await screen.findByText(mockDemanda.title);
     expect(screen.getByText(mockDemanda.author)).toBeInTheDocument();
     expect(screen.getByText(mockDemanda.entity)).toBeInTheDocument();
     expect(screen.getByText(mockDemanda.summary)).toBeInTheDocument();
     expect(screen.getAllByText(mockDemanda.status).length).toBeGreaterThan(0);
   });
 
-  it("displays the systemId field from the spec", () => {
+  it("displays the systemId field from the spec", async () => {
     renderWithProviders(<DemandaDetail />, {
       initialPath: `/demandas/${mockDemanda.id}`,
-      queryClient: buildSeededClient(mockDemanda.id),
     });
 
     // systemId is a required field in the Demanda spec schema.
     // The component renders it as "#<systemId>" (e.g. "#INT-001").
-    expect(screen.getByText(`#${mockDemanda.systemId}`)).toBeInTheDocument();
+    await screen.findByText(`#${mockDemanda.systemId}`);
   });
 
   it("shows a not-found message when the API returns 404", async () => {
@@ -70,7 +68,7 @@ describe("Demanda detail page", () => {
       )
     );
 
-    // No cache pre-seeding — let the component make a real (MSW-intercepted)
+    // No cache pre-seeding — the component makes a real (MSW-intercepted)
     // fetch call so this test exercises the full request → error → UI path.
     renderWithProviders(<DemandaDetail />, {
       initialPath: "/demandas/nonexistent-id",

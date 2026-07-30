@@ -1,14 +1,14 @@
 /**
  * Integration test: Dashboard page
  *
- * Verifies that when React Query's cache holds data shaped exactly like the
- * OpenAPI spec schemas, the Dashboard component renders the correct values.
+ * Exercises the full path:
+ *   MSW handler → customFetch → React Query → component render
  *
- * Why pre-seed before render:
- *   React Query v5 observer subscriptions and React 18 concurrent rendering
- *   can make post-render setQueryData unreliable in tests.  Pre-seeding the
- *   QueryClient before the component mounts guarantees the component sees
- *   data on its very first render pass (no loading skeleton, no race).
+ * Tests render the Dashboard with a fresh (empty) QueryClient.  React Query
+ * fetches data on mount; MSW intercepts each request and returns a fixture
+ * payload typed against the generated OpenAPI schemas.  Assertions use
+ * `findBy*` (async) so they wait for React Query to commit the response and
+ * trigger a re-render before checking the DOM.
  *
  * Spec-contract enforcement:
  *   Fixtures in fixtures.ts are annotated with the TypeScript types generated
@@ -16,53 +16,36 @@
  *   If the spec renames or removes a required field, the codegen regenerates
  *   the types and the fixture annotation here fails to compile — catching the
  *   mismatch before a broken build reaches production.
+ *
+ *   Because these tests exercise the real fetch path, a bug in customFetch or
+ *   a malformed MSW response body would also be caught here (not just at the
+ *   raw-fetch layer tested by msw-sanity.test.ts).
+ *
+ * Async pattern:
+ *   `findBy*` internally calls `waitFor`, which wraps each poll in `act()`.
+ *   Each `act()` flush lets React commit any pending state updates, including
+ *   the re-render triggered by React Query after MSW returns the response.
+ *   See render-utils.tsx for a full explanation.
  */
 import { describe, it, expect } from "vitest";
 import { screen } from "@testing-library/react";
-import { QueryClient } from "@tanstack/react-query";
-import {
-  getGetDashboardSummaryQueryKey,
-  getListDemandasQueryKey,
-  getListInformativosQueryKey,
-  getGetCertidaoStatusQueryKey,
-} from "@workspace/api-client-react";
 import { renderWithProviders } from "../test/render-utils";
 import {
   mockDashboardSummary,
   mockDemanda,
-  mockDemandaVencida,
   mockInformativo,
-  mockCertidaoStatus,
 } from "../test/fixtures";
 import Dashboard from "../pages/dashboard";
 
-/** Build a QueryClient pre-seeded with all the data the Dashboard queries need. */
-function buildSeededClient() {
-  const qc = new QueryClient({
-    defaultOptions: { queries: { retry: false, refetchOnWindowFocus: false } },
-  });
-  // useGetDashboardSummary()          → key ['/api/dashboard/summary']
-  qc.setQueryData(getGetDashboardSummaryQueryKey(), mockDashboardSummary);
-  // useListDemandas({})               → key ['/api/demandas', {}]
-  qc.setQueryData(getListDemandasQueryKey({}), [mockDemanda, mockDemandaVencida]);
-  // useListInformativos({})           → key ['/api/informativos', {}]
-  qc.setQueryData(getListInformativosQueryKey({}), [mockInformativo]);
-  // useGetCertidaoStatus()            → key ['/api/certidao']
-  qc.setQueryData(getGetCertidaoStatusQueryKey(), mockCertidaoStatus);
-  return qc;
-}
-
 describe("Dashboard page", () => {
-  it("renders stat cards with counts from DashboardSummary", () => {
-    renderWithProviders(<Dashboard />, {
-      initialPath: "/",
-      queryClient: buildSeededClient(),
-    });
+  it("renders stat cards with counts from DashboardSummary", async () => {
+    renderWithProviders(<Dashboard />, { initialPath: "/" });
 
-    // Each value comes from a spec-required field (DashboardSummary schema).
-    expect(
-      screen.getByText(String(mockDashboardSummary.pendingDemandas))
-    ).toBeInTheDocument();
+    // findByText waits (via act-wrapped waitFor) for React Query to fetch from
+    // MSW and re-render the component with real data — no cache pre-seeding.
+    await screen.findByText(String(mockDashboardSummary.pendingDemandas));
+
+    // Once the first value is in the DOM the other counts are too.
     expect(
       screen.getByText(String(mockDashboardSummary.expiredDemandas))
     ).toBeInTheDocument();
@@ -74,24 +57,18 @@ describe("Dashboard page", () => {
     ).toBeInTheDocument();
   });
 
-  it("renders a recent demanda title and status from the Demanda list", () => {
-    renderWithProviders(<Dashboard />, {
-      initialPath: "/",
-      queryClient: buildSeededClient(),
-    });
+  it("renders a recent demanda title and status from the Demanda list", async () => {
+    renderWithProviders(<Dashboard />, { initialPath: "/" });
 
     // title and status are required fields in the Demanda spec schema.
-    expect(screen.getByText(mockDemanda.title)).toBeInTheDocument();
+    await screen.findByText(mockDemanda.title);
     expect(screen.getAllByText(mockDemanda.status).length).toBeGreaterThan(0);
   });
 
-  it("renders a recent informativo title from the Informativo list", () => {
-    renderWithProviders(<Dashboard />, {
-      initialPath: "/",
-      queryClient: buildSeededClient(),
-    });
+  it("renders a recent informativo title from the Informativo list", async () => {
+    renderWithProviders(<Dashboard />, { initialPath: "/" });
 
     // title is a required field in the Informativo spec schema.
-    expect(screen.getByText(mockInformativo.title)).toBeInTheDocument();
+    await screen.findByText(mockInformativo.title);
   });
 });
