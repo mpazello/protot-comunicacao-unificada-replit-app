@@ -316,7 +316,7 @@ export default function Dashboard() {
                 <div className="flex-1 min-w-0">
                   <p className="text-sm font-semibold text-[#1E293B] line-clamp-1">{info.title}</p>
                   <p className="text-xs text-[#5A7295] mt-0.5 line-clamp-1">
-                    {formatDate(info.date)} · {info.category}
+                    {formatDate(info.date)} · {info.content}
                   </p>
                 </div>
                 <Link
