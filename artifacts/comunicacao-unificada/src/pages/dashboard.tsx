@@ -246,12 +246,14 @@ export default function Dashboard() {
                   </td>
                   <td className="px-3 py-3 text-[#5A7295] font-mono">{d.systemId}</td>
                   <td className="px-3 py-3 max-w-xs">
-                    <span className="text-[#1E293B] font-medium line-clamp-1">{d.title}</span>
-                    {d.unread && (
-                      <span className="ml-2 inline-flex items-center px-1.5 py-0.5 text-[10px] font-semibold bg-[#E6F2F9] text-[#0068AB] border border-[#B3E5FC] rounded">
-                        Novo
-                      </span>
-                    )}
+                    <div className="flex items-center gap-2 min-w-0">
+                      <span className="text-[#1E293B] font-medium truncate">{d.title}</span>
+                      {d.unread && (
+                        <span className="shrink-0 inline-flex items-center px-1.5 py-0.5 text-[10px] font-semibold bg-[#E6F2F9] text-[#0068AB] border border-[#B3E5FC] rounded">
+                          Novo
+                        </span>
+                      )}
+                    </div>
                   </td>
                   <td className="px-3 py-3 whitespace-nowrap">
                     <span className={`font-medium ${d.status === "Vencida" ? "text-[#E53935]" : "text-[#334155]"}`}>
