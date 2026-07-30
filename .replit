@@ -20,6 +20,10 @@ author = "agent"
 task = "workflow.run"
 args = "codegen:check"
 
+[[workflows.workflow.tasks]]
+task = "workflow.run"
+args = "integration-test"
+
 [[workflows.workflow]]
 name = "codegen:check"
 author = "agent"
@@ -27,6 +31,17 @@ author = "agent"
 [[workflows.workflow.tasks]]
 task = "shell.exec"
 args = "pnpm run codegen:check"
+
+[workflows.workflow.metadata]
+isValidation = true
+
+[[workflows.workflow]]
+name = "integration-test"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "pnpm --filter @workspace/comunicacao-unificada run test"
 
 [workflows.workflow.metadata]
 isValidation = true
