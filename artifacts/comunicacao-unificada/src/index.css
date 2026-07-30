@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;600;700;900&family=Space+Mono&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,500;0,600;0,700;0,900;1,400&display=swap');
 @import 'tailwindcss';
 @import 'tw-animate-css';
 @plugin "@tailwindcss/typography";
@@ -66,27 +66,15 @@
   --color-accent-500: hsl(var(--accent-500));
   --color-accent-700: hsl(var(--accent-700));
 
-  /* Dedicated "done" status token for Concluída — the Informative scale
-     doesn't clear 4.5:1 text contrast on light backgrounds, so status
-     badges get their own success hue kept distinct from the green/olive
-     system-badge hues (e-Contas, Agenda) below. */
   --color-status-success: hsl(var(--status-success));
-  /* Foreground (text/icon) color for interactive surfaces using status-success
-     as their background — white in light mode, very-dark-green in dark mode
-     where the token lightens to 68% L. */
   --color-status-success-foreground: hsl(var(--status-success-foreground));
 
-  /* Categorical system-badge colors (Integra, SGA, CACO, e-Contas, Agenda) —
-     hues chosen to stay clear of Primary/Informative/Alert/Accent so badges
-     never get mistaken for a status or brand cue. */
+  /* Categorical system-badge colors (Integra, SGA, CACO, e-Contas, Agenda) */
   --color-system-integra: hsl(var(--system-integra));
   --color-system-sga: hsl(var(--system-sga));
   --color-system-caco: hsl(var(--system-caco));
   --color-system-econtas: hsl(var(--system-econtas));
   --color-system-agenda: hsl(var(--system-agenda));
-  /* Foreground (text/icon) for interactive surfaces using a system-badge token
-     as their background — white in light mode (dark backgrounds), very-dark
-     hue-matched in dark mode (where the tokens lighten to 64–74% L). */
   --color-system-integra-foreground: hsl(var(--system-integra-foreground));
   --color-system-sga-foreground: hsl(var(--system-sga-foreground));
   --color-system-caco-foreground: hsl(var(--system-caco-foreground));
@@ -97,13 +85,13 @@
   --font-serif: var(--app-font-serif);
   --font-mono: var(--app-font-mono);
 
-  --radius-sm: calc(var(--radius) - 4px);
-  --radius-md: calc(var(--radius) - 2px);
-  --radius-lg: var(--radius);
-  --radius-xl: calc(var(--radius) + 4px);
+  --radius-sm: calc(var(--radius) - 2px);
+  --radius-md: var(--radius);
+  --radius-lg: calc(var(--radius) + 4px);
+  --radius-xl: calc(var(--radius) + 8px);
 }
 
-/* LIGHT MODE */
+/* ─── LIGHT MODE — tokens derived from Figma "Central de Comunicação Unificada" ─── */
 :root {
   --button-outline: rgba(0, 0, 0, 0.1);
   --badge-outline: rgba(0, 0, 0, 0.05);
@@ -111,88 +99,97 @@
   --elevate-1: rgba(0, 0, 0, 0.03);
   --elevate-2: rgba(0, 0, 0, 0.08);
 
-  /* TCE-PR institutional blue identity */
-  --background: 204 30% 98%;
-  --foreground: 204 40% 14%;
-  --border: 204 20% 89%;
+  /* Page — #F8FAFC */
+  --background: 210 40% 98%;
+  /* Text — #1E293B */
+  --foreground: 215 32% 17%;
+  /* Border — #CCD4E0 */
+  --border: 213 27% 84%;
 
+  /* Card — #FFFFFF */
   --card: 0 0% 100%;
-  --card-foreground: 204 40% 14%;
-  --card-border: 204 20% 89%;
+  --card-foreground: 215 32% 17%;
+  --card-border: 219 25% 92%;
 
-  --sidebar: 204 100% 12%;
-  --sidebar-foreground: 204 30% 95%;
-  --sidebar-border: 204 60% 18%;
-  --sidebar-primary: 204 100% 26%;
+  /* ── Sidebar: white with blue active items (Figma) ──────────────────────── */
+  /* Sidebar bg — #FFFFFF */
+  --sidebar: 0 0% 100%;
+  /* Sidebar text — #1E293B */
+  --sidebar-foreground: 215 32% 17%;
+  /* Sidebar border-right — #E4E8EF */
+  --sidebar-border: 219 25% 92%;
+  /* Active nav item bg — #0068AB */
+  --sidebar-primary: 204 100% 34%;
   --sidebar-primary-foreground: 0 0% 100%;
-  --sidebar-accent: 204 60% 20%;
-  --sidebar-accent-foreground: 204 30% 98%;
+  /* Hover nav item bg — #E6F2F9 */
+  --sidebar-accent: 204 62% 94%;
+  /* Hover nav item text — #005086 */
+  --sidebar-accent-foreground: 204 100% 26%;
   --sidebar-ring: 204 100% 34%;
 
   --popover: 0 0% 100%;
-  --popover-foreground: 204 40% 14%;
-  --popover-border: 204 20% 89%;
+  --popover-foreground: 215 32% 17%;
+  --popover-border: 219 25% 92%;
 
   /* Primary — Azul Institucional #005086 */
   --primary: 204 100% 26%;
   --primary-foreground: 0 0% 100%;
 
-  --secondary: 202 62% 88%;
+  /* Secondary — Azul Claro #E6F2F9 */
+  --secondary: 204 62% 94%;
   --secondary-foreground: 204 100% 26%;
 
-  --muted: 204 20% 94%;
-  --muted-foreground: 204 15% 42%;
+  /* Muted — #F2F4F7 bg / #5A7295 text */
+  --muted: 220 18% 96%;
+  --muted-foreground: 213 25% 47%;
 
-  /* Accent — Amarelo Destaque #FFA800 */
-  --accent: 40 100% 50%;
-  --accent-foreground: 41 100% 20%;
+  /* Accent — Amarelo Destaque #CC8B00 (text) / #FFEDC2 (bg) */
+  --accent: 40 100% 40%;
+  --accent-foreground: 0 0% 100%;
 
-  /* Alert — Vermelho Crítico #F44336 */
-  --destructive: 4 90% 58%;
+  /* Destructive — Vermelho #E53935 */
+  --destructive: 1 79% 57%;
   --destructive-foreground: 0 0% 100%;
 
-  --input: 204 20% 85%;
-  --ring: 204 100% 26%;
+  /* Input border — #E4E8EF */
+  --input: 219 25% 92%;
+  --ring: 204 100% 34%;
 
-  /* Chart palette drawn from Primary / Informative / Accent / Alert scales */
+  /* Charts — Primary / Info / Accent / Alert */
   --chart-1: 204 100% 26%;
   --chart-2: 199 92% 56%;
   --chart-3: 40 100% 50%;
-  --chart-4: 203 66% 76%;
-  --chart-5: 4 90% 58%;
+  --chart-4: 213 25% 47%;
+  --chart-5: 1 79% 57%;
 
-  /* Semantic scales from the TCE-PR style guide (100 light -> 800 dark) */
-  --informative-100: 199 94% 94%;
+  /* Informative (info blue scale) */
+  --informative-100: 204 62% 94%;
   --informative-300: 199 92% 74%;
   --informative-500: 199 92% 56%;
   --informative-700: 201 98% 41%;
 
+  /* Alert (red scale) */
   --alert-100: 7 75% 95%;
   --alert-300: 0 73% 77%;
-  --alert-500: 4 90% 58%;
+  --alert-500: 1 79% 57%;
   --alert-700: 0 66% 47%;
 
+  /* Accent / Warning (amber/orange scale — #E65100 / #CC8B00) */
   --accent-100: 44 100% 95%;
-  --accent-300: 41 100% 76%;
-  --accent-500: 40 100% 50%;
-  --accent-700: 41 100% 30%;
+  --accent-300: 40 100% 76%;
+  --accent-500: 40 100% 40%;
+  --accent-700: 24 100% 45%;
 
-  /* Dedicated "done" status hue for Concluída (light mode) — verified
-     >=4.5:1 as text on card/background; kept apart from the system-badge
-     greens (e-Contas 155°, Agenda 95°). */
-  --status-success: 130 55% 28%;
-  /* White text on the dark-green button bg (28% L) clears 4.5:1 in light. */
+  /* Status success — Concluída (#1B5E20 dark green) */
+  --status-success: 124 54% 24%;
   --status-success-foreground: 0 0% 100%;
 
-  /* System badge palette (light mode) — each hue verified at ≥4.5:1 text
-     contrast against a near-white badge background. */
+  /* System badges */
   --system-integra: 235 60% 35%;
   --system-sga: 280 55% 36%;
   --system-caco: 325 60% 38%;
   --system-econtas: 155 55% 28%;
   --system-agenda: 95 45% 28%;
-  /* White text on each dark (28–38% L) system-badge background clears 4.5:1
-     in light mode — same approach as status-success-foreground. */
   --system-integra-foreground: 0 0% 100%;
   --system-sga-foreground: 0 0% 100%;
   --system-caco-foreground: 0 0% 100%;
@@ -201,17 +198,19 @@
 
   --app-font-sans: 'Lato', sans-serif;
   --app-font-serif: Georgia, serif;
-  --app-font-mono: 'Space Mono', monospace;
-  --radius: 0.375rem;
+  --app-font-mono: 'Courier New', monospace;
 
-  --shadow-2xs: 0px 1px 0px 0px rgba(0, 0, 0, 0.05);
-  --shadow-xs: 0px 2px 4px 0px rgba(0, 0, 0, 0.02);
-  --shadow-sm: 0px 4px 8px -2px rgba(0, 0, 0, 0.05), 0px 2px 4px -2px rgba(0, 0, 0, 0.02);
-  --shadow: 0px 8px 16px -4px rgba(0, 0, 0, 0.05), 0px 4px 8px -4px rgba(0, 0, 0, 0.02);
-  --shadow-md: 0px 12px 24px -6px rgba(0, 0, 0, 0.05), 0px 6px 12px -6px rgba(0, 0, 0, 0.02);
-  --shadow-lg: 0px 16px 32px -8px rgba(0, 0, 0, 0.05), 0px 8px 16px -8px rgba(0, 0, 0, 0.02);
-  --shadow-xl: 0px 24px 48px -12px rgba(0, 0, 0, 0.05), 0px 12px 24px -12px rgba(0, 0, 0, 0.02);
-  --shadow-2xl: 0px 32px 64px -16px rgba(0, 0, 0, 0.05);
+  /* Border-radius: 4px base (Figma), 8px for cards */
+  --radius: 0.25rem;
+
+  --shadow-2xs: 0px 1px 2px 0px rgba(0, 0, 0, 0.04);
+  --shadow-xs: 0px 2px 4px 0px rgba(0, 0, 0, 0.06);
+  --shadow-sm: 0px 2px 8px 0px rgba(0, 0, 0, 0.08), 0px 1px 2px 0px rgba(0, 0, 0, 0.04);
+  --shadow: 0px 4px 12px 0px rgba(0, 0, 0, 0.08), 0px 2px 4px 0px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0px 8px 20px 0px rgba(0, 0, 0, 0.08), 0px 4px 8px 0px rgba(0, 0, 0, 0.04);
+  --shadow-lg: 0px 12px 32px 0px rgba(0, 0, 0, 0.10), 0px 6px 12px 0px rgba(0, 0, 0, 0.04);
+  --shadow-xl: 0px 20px 48px 0px rgba(0, 0, 0, 0.10), 0px 10px 20px 0px rgba(0, 0, 0, 0.04);
+  --shadow-2xl: 0px 32px 64px 0px rgba(0, 0, 0, 0.12);
 
   --sidebar-primary-border: hsl(from hsl(var(--sidebar-primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
   --sidebar-accent-border: hsl(from hsl(var(--sidebar-accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
@@ -222,6 +221,7 @@
   --destructive-border: hsl(from hsl(var(--destructive)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
 }
 
+/* ─── DARK MODE ─────────────────────────────────────────────────────────────── */
 .dark {
   --button-outline: rgba(255, 255, 255, 0.1);
   --badge-outline: rgba(255, 255, 255, 0.05);
@@ -229,52 +229,50 @@
   --elevate-1: rgba(255, 255, 255, 0.04);
   --elevate-2: rgba(255, 255, 255, 0.09);
 
-  --background: 204 35% 7%;
-  --foreground: 204 20% 92%;
-  --border: 204 25% 18%;
+  --background: 215 32% 7%;
+  --foreground: 210 30% 92%;
+  --border: 215 20% 20%;
 
-  --card: 204 35% 9%;
-  --card-foreground: 204 20% 92%;
-  --card-border: 204 25% 18%;
+  --card: 215 30% 10%;
+  --card-foreground: 210 30% 92%;
+  --card-border: 215 20% 20%;
 
-  --sidebar: 204 45% 5%;
-  --sidebar-foreground: 204 20% 92%;
-  --sidebar-border: 204 40% 12%;
-  --sidebar-primary: 203 66% 64%;
-  --sidebar-primary-foreground: 204 100% 12%;
-  --sidebar-accent: 204 35% 14%;
-  --sidebar-accent-foreground: 204 20% 95%;
-  --sidebar-ring: 203 66% 64%;
+  /* Sidebar dark mode — deep navy */
+  --sidebar: 215 40% 6%;
+  --sidebar-foreground: 210 30% 90%;
+  --sidebar-border: 215 30% 14%;
+  --sidebar-primary: 204 80% 55%;
+  --sidebar-primary-foreground: 215 40% 8%;
+  --sidebar-accent: 215 30% 16%;
+  --sidebar-accent-foreground: 204 80% 75%;
+  --sidebar-ring: 204 80% 55%;
 
-  --popover: 204 35% 9%;
-  --popover-foreground: 204 20% 92%;
-  --popover-border: 204 25% 18%;
+  --popover: 215 30% 10%;
+  --popover-foreground: 210 30% 92%;
+  --popover-border: 215 20% 20%;
 
-  /* Primary — Azul Institucional, lightened for dark-mode contrast */
-  --primary: 203 66% 64%;
-  --primary-foreground: 204 100% 12%;
+  --primary: 204 80% 55%;
+  --primary-foreground: 215 40% 8%;
 
-  --secondary: 204 30% 16%;
-  --secondary-foreground: 202 62% 88%;
+  --secondary: 215 25% 18%;
+  --secondary-foreground: 204 62% 88%;
 
-  --muted: 204 30% 16%;
-  --muted-foreground: 204 15% 65%;
+  --muted: 215 25% 16%;
+  --muted-foreground: 213 20% 62%;
 
-  /* Accent — Amarelo Destaque */
   --accent: 40 100% 60%;
   --accent-foreground: 41 100% 14%;
 
-  /* Alert — Vermelho Crítico */
   --destructive: 0 73% 60%;
   --destructive-foreground: 0 0% 100%;
 
-  --input: 204 30% 20%;
-  --ring: 203 66% 64%;
+  --input: 215 25% 22%;
+  --ring: 204 80% 55%;
 
-  --chart-1: 203 66% 64%;
+  --chart-1: 204 80% 55%;
   --chart-2: 199 91% 64%;
   --chart-3: 40 100% 60%;
-  --chart-4: 202 62% 88%;
+  --chart-4: 213 25% 62%;
   --chart-5: 0 73% 60%;
 
   --informative-100: 206 40% 22%;
@@ -292,23 +290,14 @@
   --accent-500: 40 100% 60%;
   --accent-700: 40 100% 50%;
 
-  /* Dedicated "done" status hue for Concluída (dark mode) — lightened for
-     >=4.5:1 against the dark card background, same hue as the light-mode
-     token, kept apart from the system-badge greens. */
   --status-success: 130 45% 68%;
-  /* Very dark green so text on the 68%-L button bg clears 4.5:1 in dark mode. */
   --status-success-foreground: 130 60% 10%;
 
-  /* System badge palette (dark mode) — lightened for ≥4.5:1 text contrast
-     against the dark card background while keeping each system's hue. */
   --system-integra: 235 55% 72%;
   --system-sga: 280 50% 74%;
   --system-caco: 325 55% 74%;
   --system-econtas: 155 45% 68%;
   --system-agenda: 95 38% 64%;
-  /* Very-dark hue-matched foregrounds for interactive surfaces using a
-     system-badge token as their background in dark mode (64–74% L):
-     verified ≥4.5:1 against each corresponding lightened background. */
   --system-integra-foreground: 235 60% 12%;
   --system-sga-foreground: 280 55% 12%;
   --system-caco-foreground: 325 60% 12%;
@@ -370,16 +359,16 @@
   .border.hover-elevate-2:not(.no-hover-interaction-elevate)::after, .border.active-elevate-2:not(.no-active-interaction-elevate)::after {
     inset: -1px;
   }
-  
+
   .glass-panel {
-    background: rgba(255, 255, 255, 0.8);
+    background: rgba(255, 255, 255, 0.85);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
-    border: 1px solid rgba(255, 255, 255, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.5);
   }
-  
+
   .dark .glass-panel {
-    background: rgba(20, 30, 25, 0.7);
-    border: 1px solid rgba(255, 255, 255, 0.05);
+    background: rgba(15, 25, 40, 0.75);
+    border: 1px solid rgba(255, 255, 255, 0.06);
   }
 }

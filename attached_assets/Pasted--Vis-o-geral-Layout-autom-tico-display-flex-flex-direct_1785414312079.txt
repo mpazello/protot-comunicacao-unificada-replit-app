@@ -1,0 +1,9540 @@
+/* Visão geral */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+isolation: isolate;
+
+position: relative;
+width: 1400px;
+height: 1150px;
+min-height: 900px;
+
+background: #F8FAFC;
+
+
+/* _Nav_CCU_Admin */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 256px;
+height: 1150px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+z-index: 1;
+
+
+/* _Nav_Sidebar */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 18px 16px;
+gap: 8px;
+isolation: isolate;
+
+width: 256px;
+height: 1150px;
+
+background: #FFFFFF;
+border-right: 1px solid #E4E8EF;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* logo */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+align-items: center;
+padding: 0px;
+gap: 10px;
+
+width: 224px;
+height: 32px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+z-index: 5;
+
+
+/* slot-logo */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 10px;
+
+margin: 0 auto;
+width: 90px;
+height: 32px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* tce-pr-logo */
+
+width: 90px;
+height: 32px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* symbol */
+
+position: absolute;
+left: 0%;
+right: 67.78%;
+top: 0%;
+bottom: 0%;
+
+
+
+/* triangle */
+
+position: absolute;
+left: 2.95%;
+right: 68.85%;
+top: 6.28%;
+bottom: 6.3%;
+
+background: #19699C;
+
+
+/* triangle-right */
+
+position: absolute;
+left: 7.78%;
+right: 67.78%;
+top: 0%;
+bottom: 40.1%;
+
+
+
+/* triangle */
+
+position: absolute;
+left: 7.78%;
+right: 67.78%;
+top: 0%;
+bottom: 45.2%;
+
+background: #4EAADD;
+
+
+/* triangle */
+
+position: absolute;
+left: 8.91%;
+right: 71.18%;
+top: 11.11%;
+bottom: 40.1%;
+
+background: #218FC9;
+
+
+/* triangle-left */
+
+position: absolute;
+left: 0%;
+right: 90.18%;
+top: 6.05%;
+bottom: 6.52%;
+
+
+
+/* triangle */
+
+position: absolute;
+left: 0%;
+right: 94.16%;
+top: 6.05%;
+bottom: 6.52%;
+
+background: #60C9EF;
+
+
+/* triangle */
+
+position: absolute;
+left: 3.37%;
+right: 90.18%;
+top: 26.59%;
+bottom: 15.96%;
+
+background: #31ABD9;
+
+
+/* triangle-down */
+
+position: absolute;
+left: 2.97%;
+right: 68.83%;
+top: 66.21%;
+bottom: 0%;
+
+
+
+/* triangle */
+
+position: absolute;
+left: 2.97%;
+right: 68.83%;
+top: 66.21%;
+bottom: 0%;
+
+background: #54C6EE;
+
+
+/* triangle */
+
+position: absolute;
+left: 6.91%;
+right: 76.2%;
+top: 68.73%;
+bottom: 11.04%;
+
+background: #26A9D9;
+
+
+/* label */
+
+position: absolute;
+height: 13.27px;
+left: 39.65%;
+right: 0%;
+top: calc(50% - 13.27px/2 - 0.06px);
+
+
+
+/* TCE-PR */
+
+position: absolute;
+left: 39.65%;
+right: 0%;
+top: 29.06%;
+bottom: 29.47%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 39.65%;
+right: 26.44%;
+top: 29.06%;
+bottom: 29.47%;
+
+background: #05558D;
+
+
+/* Path 146 */
+
+position: absolute;
+left: 76.6%;
+right: 0%;
+top: 29.53%;
+bottom: 29.93%;
+
+background: #2499D5;
+
+
+/* _IconButton */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+margin: 0 auto;
+width: 20px;
+height: 20px;
+
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* content */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 20px;
+height: 20px;
+
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 1;
+
+
+/* icon */
+
+width: 14px;
+height: 14px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 25%;
+right: 25.1%;
+top: 25%;
+bottom: 25%;
+
+background: #0068AB;
+
+
+/* _Divider */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 224px;
+height: 1px;
+
+background: #CCD4E0;
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+z-index: 4;
+
+
+/* nav_user */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 10px;
+
+width: 224px;
+height: 40px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+z-index: 3;
+
+
+/* _Nav_OverlayUser */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 8px;
+
+width: 224px;
+height: 40px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* _Avatar
+
+<p>Use para representar usuários, perfis ou entidades. Quando não houver imagem disponível, utilize iniciais ou representação padrão consistente.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 30px;
+height: 30px;
+
+background: #E4E8EF;
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* TC */
+
+width: 15px;
+height: 12px;
+
+/* font-family/lato/regular-400/12-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 12px */
+
+color: #42546E;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* user */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 2px;
+
+width: 186px;
+height: 40px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Oferecer contraste mínimo entre plano de fundo e p */
+
+width: 186px;
+height: 14px;
+
+/* font-family/lato/semibold-600/14-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 600;
+font-size: 14px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 14px */
+
+color: #1E293B;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Oferecer contraste mínimo entre plano de fundo e p */
+
+display: none;
+width: 186px;
+height: 12px;
+
+/* font-family/lato/regular-400/12-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 12px */
+
+color: #005086;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Oferecer contraste mínimo entre plano de fundo e p */
+
+width: 186px;
+height: 10px;
+
+/* font-family/lato/regular-400/caption */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 10px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 10px */
+
+color: #5A7295;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* _Card
+
+<p>Utilize para agrupar informações relacionadas em uma mesma seção, mantendo hierarquia visual clara. Evite excesso de conteúdo ou múltiplas ações concorrentes dentro do mesmo card.</p>
+*/
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 24px;
+
+display: none;
+width: 256px;
+height: 459px;
+
+background: #FFFFFF;
+border: 1px solid #CCD4E0;
+border-radius: 8px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* _Divider */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 224px;
+height: 1px;
+
+background: #CCD4E0;
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+align-self: stretch;
+flex-grow: 0;
+z-index: 2;
+
+
+/* slot-navegacao */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 4px;
+
+width: 224px;
+height: 1008px;
+overflow-y: scroll;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 4;
+align-self: stretch;
+flex-grow: 1;
+z-index: 1;
+
+
+/* Frame 163 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 625px;
+
+width: 224px;
+height: 1007px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* nav_list */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 4px;
+
+width: 224px;
+height: 323px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* _TreeView
+
+<p>Use para representar estruturas hierárquicas complexas. Priorize organização lógica e expansão progressiva do conteúdo.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 8px;
+gap: 6px;
+
+width: 224px;
+height: 32px;
+
+background: #E6F2F9;
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* home */
+
+width: 16px;
+height: 16px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 16.66%;
+right: 16.67%;
+top: 14.59%;
+bottom: 12.5%;
+
+background: #0068AB;
+
+
+/* checkbox
+
+<p>Utilize para múltiplas seleções independentes. Labels devem ser objetivas e facilmente compreensíveis.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 6px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* ListItem */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 2px;
+
+width: 186px;
+height: 14px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 1;
+
+
+/* Label */
+
+width: 186px;
+height: 14px;
+
+/* font-family/lato/regular-400/14-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 14px */
+
+color: #003D64;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Secondary text */
+
+display: none;
+width: 97.33px;
+height: 12px;
+
+/* font-family/lato/regular-400/12-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 12px */
+
+color: #0068AB;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* keyboard_arrow_down */
+
+display: none;
+width: 16px;
+height: 16px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* _TreeView
+
+<p>Use para representar estruturas hierárquicas complexas. Priorize organização lógica e expansão progressiva do conteúdo.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 8px;
+gap: 6px;
+
+width: 224px;
+height: 32px;
+
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* assignment */
+
+width: 16px;
+height: 16px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 4.16%;
+bottom: 12.5%;
+
+background: #0068AB;
+
+
+/* checkbox
+
+<p>Utilize para múltiplas seleções independentes. Labels devem ser objetivas e facilmente compreensíveis.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 6px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* ListItem */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 2px;
+
+width: 186px;
+height: 14px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 1;
+
+
+/* Label */
+
+width: 186px;
+height: 14px;
+
+/* font-family/lato/regular-400/14-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 14px */
+
+color: #003D64;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Secondary text */
+
+display: none;
+width: 97.33px;
+height: 12px;
+
+/* font-family/lato/regular-400/12-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 12px */
+
+color: #0068AB;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* keyboard_arrow_down */
+
+display: none;
+width: 16px;
+height: 16px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* _TreeView
+
+<p>Use para representar estruturas hierárquicas complexas. Priorize organização lógica e expansão progressiva do conteúdo.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 8px;
+gap: 6px;
+
+width: 224px;
+height: 32px;
+
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* info */
+
+width: 16px;
+height: 16px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 8.34%;
+right: 8.33%;
+top: 8.34%;
+bottom: 8.33%;
+
+background: #0068AB;
+
+
+/* checkbox
+
+<p>Utilize para múltiplas seleções independentes. Labels devem ser objetivas e facilmente compreensíveis.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 6px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* ListItem */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 2px;
+
+width: 186px;
+height: 14px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 1;
+
+
+/* Label */
+
+width: 186px;
+height: 14px;
+
+/* font-family/lato/regular-400/14-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 14px */
+
+color: #003D64;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Secondary text */
+
+display: none;
+width: 97.33px;
+height: 12px;
+
+/* font-family/lato/regular-400/12-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 12px */
+
+color: #0068AB;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* keyboard_arrow_down */
+
+display: none;
+width: 16px;
+height: 16px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* _TreeView
+
+<p>Use para representar estruturas hierárquicas complexas. Priorize organização lógica e expansão progressiva do conteúdo.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 8px;
+gap: 6px;
+
+width: 224px;
+height: 32px;
+
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* order_approve */
+
+width: 16px;
+height: 16px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 4.17%;
+top: 12.5%;
+bottom: 4.17%;
+
+background: #0068AB;
+
+
+/* checkbox
+
+<p>Utilize para múltiplas seleções independentes. Labels devem ser objetivas e facilmente compreensíveis.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 6px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* ListItem */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 2px;
+
+width: 186px;
+height: 14px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 1;
+
+
+/* Label */
+
+width: 186px;
+height: 14px;
+
+/* font-family/lato/regular-400/14-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 14px */
+
+color: #003D64;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Secondary text */
+
+display: none;
+width: 97.33px;
+height: 12px;
+
+/* font-family/lato/regular-400/12-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 12px */
+
+color: #0068AB;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* keyboard_arrow_down */
+
+display: none;
+width: 16px;
+height: 16px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* notifications */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 16px;
+isolation: isolate;
+
+width: 224px;
+height: 49px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* row */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 16px;
+isolation: isolate;
+
+width: 224px;
+height: 49px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+z-index: 0;
+
+
+/* _Divider */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 224px;
+height: 1px;
+
+background: #CCD4E0;
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+z-index: 1;
+
+
+/* _TreeView
+
+<p>Use para representar estruturas hierárquicas complexas. Priorize organização lógica e expansão progressiva do conteúdo.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 8px;
+gap: 6px;
+
+width: 224px;
+height: 32px;
+
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+z-index: 0;
+
+
+/* logout */
+
+width: 16px;
+height: 16px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 14.17%;
+top: 12.5%;
+bottom: 12.5%;
+
+background: #0068AB;
+
+
+/* checkbox
+
+<p>Utilize para múltiplas seleções independentes. Labels devem ser objetivas e facilmente compreensíveis.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 6px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* ListItem */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 2px;
+
+width: 186px;
+height: 14px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 1;
+
+
+/* Label */
+
+width: 186px;
+height: 14px;
+
+/* font-family/lato/regular-400/14-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 14px */
+
+color: #003D64;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Secondary text */
+
+display: none;
+width: 97.33px;
+height: 12px;
+
+/* font-family/lato/regular-400/12-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 12px */
+
+color: #0068AB;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* keyboard_arrow_down */
+
+display: none;
+width: 16px;
+height: 16px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* notifications */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 16px;
+isolation: isolate;
+
+display: none;
+width: 224px;
+height: 49px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 5;
+align-self: stretch;
+flex-grow: 0;
+z-index: 0;
+
+
+/* content */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 24px;
+gap: 24px;
+isolation: isolate;
+
+width: 1144px;
+height: 1150px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 1;
+z-index: 0;
+
+
+/* _Page_Info */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 20px 24px;
+gap: 16px;
+
+width: 1096px;
+height: 99px;
+
+background: rgba(255, 255, 255, 0.9);
+box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.08);
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+z-index: 4;
+
+
+/* col */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 8px;
+
+width: 1048px;
+height: 59px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* title */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 4px;
+
+width: 1048px;
+height: 29px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* _Nav_Back */
+
+display: none;
+width: 14px;
+height: 14px;
+
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Título da página */
+
+width: 1048px;
+height: 29px;
+
+/* font-family/lato/headdings/bold-700/h1 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 700;
+font-size: 24px;
+line-height: 29px;
+/* idêntico à altura da caixa */
+letter-spacing: -0.01em;
+
+color: #005086;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 1;
+
+
+/* _Breadcrumb */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+
+width: 1048px;
+height: 22px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* _BreadcrumbsLink */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 4px 8px;
+gap: 4px;
+
+width: 102px;
+height: 22px;
+
+background: #E6F2F9;
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* icon */
+
+width: 14px;
+height: 14px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 16.67%;
+right: 16.66%;
+top: 14.58%;
+bottom: 12.5%;
+
+background: #0068AB;
+
+
+/* Label */
+
+width: 68px;
+height: 14px;
+
+/* font-family/lato/regular-400/14-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 14px */
+
+color: #0068AB;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* icon */
+
+display: none;
+width: 14px;
+height: 14px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* _BreadcrumbsLink
+
+<p>Um breadcrumb é uma lista de links que ajuda a visualizar a localização de uma página dentro da estrutura hierárquica de um site, permitindo a navegação até qualquer um dos seus ancestrais.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 4px 8px;
+gap: 4px;
+
+display: none;
+width: 73px;
+height: 22px;
+
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* icon */
+
+display: none;
+width: 14px;
+height: 14px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* _BreadcrumbsLink
+
+<p>Um breadcrumb é uma lista de links que ajuda a visualizar a localização de uma página dentro da estrutura hierárquica de um site, permitindo a navegação até qualquer um dos seus ancestrais.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 4px 8px;
+gap: 4px;
+
+display: none;
+width: 70px;
+height: 22px;
+
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+
+/* icon */
+
+display: none;
+width: 14px;
+height: 14px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 5;
+flex-grow: 0;
+
+
+/* _BreadcrumbsLink
+
+<p>Um breadcrumb é uma lista de links que ajuda a visualizar a localização de uma página dentro da estrutura hierárquica de um site, permitindo a navegação até qualquer um dos seus ancestrais.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 4px 8px;
+gap: 4px;
+
+display: none;
+width: 49px;
+height: 22px;
+
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 6;
+flex-grow: 0;
+
+
+/* icon */
+
+display: none;
+width: 14px;
+height: 14px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 7;
+flex-grow: 0;
+
+
+/* _BreadcrumbsLink
+
+<p>Um breadcrumb é uma lista de links que ajuda a visualizar a localização de uma página dentro da estrutura hierárquica de um site, permitindo a navegação até qualquer um dos seus ancestrais.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 4px 8px;
+gap: 4px;
+
+display: none;
+width: 49px;
+height: 22px;
+
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 8;
+flex-grow: 0;
+
+
+/* icon */
+
+display: none;
+width: 14px;
+height: 14px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 9;
+flex-grow: 0;
+
+
+/* _BreadcrumbsLink
+
+<p>Um breadcrumb é uma lista de links que ajuda a visualizar a localização de uma página dentro da estrutura hierárquica de um site, permitindo a navegação até qualquer um dos seus ancestrais.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 4px 8px;
+gap: 4px;
+
+display: none;
+width: 49px;
+height: 22px;
+
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 10;
+flex-grow: 0;
+
+
+/* icon */
+
+display: none;
+width: 14px;
+height: 14px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 11;
+flex-grow: 0;
+
+
+/* _BreadcrumbsLink
+
+<p>Um breadcrumb é uma lista de links que ajuda a visualizar a localização de uma página dentro da estrutura hierárquica de um site, permitindo a navegação até qualquer um dos seus ancestrais.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 4px 8px;
+gap: 4px;
+
+display: none;
+width: 49px;
+height: 22px;
+
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 12;
+flex-grow: 0;
+
+
+/* icon */
+
+display: none;
+width: 14px;
+height: 14px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 13;
+flex-grow: 0;
+
+
+/* _BreadcrumbsLink
+
+<p>Um breadcrumb é uma lista de links que ajuda a visualizar a localização de uma página dentro da estrutura hierárquica de um site, permitindo a navegação até qualquer um dos seus ancestrais.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 4px 8px;
+gap: 4px;
+
+display: none;
+width: 49px;
+height: 22px;
+
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 14;
+flex-grow: 0;
+
+
+/* icon */
+
+display: none;
+width: 14px;
+height: 14px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 15;
+flex-grow: 0;
+
+
+/* _BreadcrumbsLink
+
+<p>Um breadcrumb é uma lista de links que ajuda a visualizar a localização de uma página dentro da estrutura hierárquica de um site, permitindo a navegação até qualquer um dos seus ancestrais.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 4px 8px;
+gap: 4px;
+
+display: none;
+width: 49px;
+height: 22px;
+
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 16;
+flex-grow: 0;
+
+
+/* icon */
+
+display: none;
+width: 14px;
+height: 14px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 17;
+flex-grow: 0;
+
+
+/* _BreadcrumbsLink
+
+<p>Um breadcrumb é uma lista de links que ajuda a visualizar a localização de uma página dentro da estrutura hierárquica de um site, permitindo a navegação até qualquer um dos seus ancestrais.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 4px 8px;
+gap: 4px;
+
+display: none;
+width: 124px;
+height: 22px;
+
+background: #E6F2F9;
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 18;
+flex-grow: 0;
+
+
+/* col */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: flex-end;
+align-items: center;
+padding: 0px;
+gap: 8px;
+
+display: none;
+width: 356px;
+height: 40px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 176 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 16px;
+
+width: 1096px;
+height: 120px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 3;
+
+
+/* Demandas vencidas */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 16px;
+gap: 16px;
+
+width: 192px;
+height: 120px;
+
+background: #FFFFFF;
+border-top: 4px solid #334155;
+/* elevation/1 */
+box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.1);
+border-radius: 8px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 167 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 8px;
+
+width: 160px;
+height: 34px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Icone_vazio */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 11px 7px;
+gap: 10px;
+
+width: 32px;
+height: 32px;
+
+background: #E4E8EF;
+border-radius: 8px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* assignment */
+
+width: 16px;
+height: 16px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 4.16%;
+bottom: 12.5%;
+
+background: #334155;
+
+
+/* Frame 166 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px 0px;
+gap: 10px;
+
+width: 107px;
+height: 34px;
+
+background: #FFFFFF;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Demandas vencidas */
+
+width: 107px;
+height: 14px;
+
+/* font-family/lato/bold-700/12-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 700;
+font-size: 12px;
+line-height: 14px;
+
+color: #334155;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 166 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px 0px;
+gap: 10px;
+
+width: 32px;
+height: 32px;
+
+background: #FFFFFF;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* 0 */
+
+width: 13px;
+height: 25px;
+
+/* font-family/lato/headdings/bold-700/h1 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 700;
+font-size: 24px;
+line-height: 29px;
+text-align: center;
+letter-spacing: -0.01em;
+
+color: #334155;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Demandas vencidas */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 16px;
+gap: 16px;
+
+width: 192px;
+height: 120px;
+
+background: #FFFFFF;
+border-top: 4px solid #01579B;
+/* elevation/1 */
+box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.1);
+border-radius: 8px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 167 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 8px;
+
+width: 160px;
+height: 34px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Icone_vazio */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 11px 7px;
+gap: 10px;
+
+width: 32px;
+height: 32px;
+
+background: #B3E5FC;
+border-radius: 8px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* assignment */
+
+width: 16px;
+height: 16px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 4.16%;
+bottom: 12.5%;
+
+background: #01579B;
+
+
+/* Frame 166 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px 0px;
+gap: 10px;
+
+width: 116px;
+height: 34px;
+
+background: #FFFFFF;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Demandas pendentes */
+
+width: 116px;
+height: 14px;
+
+/* font-family/lato/bold-700/12-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 700;
+font-size: 12px;
+line-height: 14px;
+
+color: #334155;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 166 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px 0px;
+gap: 10px;
+
+width: 32px;
+height: 32px;
+
+background: #FFFFFF;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* 5 */
+
+width: 13px;
+height: 25px;
+
+/* font-family/lato/headdings/bold-700/h1 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 700;
+font-size: 24px;
+line-height: 29px;
+text-align: center;
+letter-spacing: -0.01em;
+
+color: #003D64;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Informativos em aberto */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 16px;
+gap: 16px;
+
+width: 192px;
+height: 120px;
+
+background: #FFFFFF;
+border-top: 4px solid #CC8B00;
+/* elevation/1 */
+box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.1);
+border-radius: 8px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Frame 167 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 8px;
+
+width: 160px;
+height: 34px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Icone_vazio */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 11px 7px;
+gap: 10px;
+
+width: 32px;
+height: 32px;
+
+background: #FFEDC2;
+border-radius: 8px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* info */
+
+width: 16px;
+height: 16px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 8.34%;
+right: 8.33%;
+top: 8.34%;
+bottom: 8.33%;
+
+background: #CC8B00;
+
+
+/* Frame 166 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px 0px;
+gap: 10px;
+
+width: 113px;
+height: 34px;
+
+background: #FFFFFF;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Informativos abertos */
+
+width: 113px;
+height: 14px;
+
+/* font-family/lato/bold-700/12-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 700;
+font-size: 12px;
+line-height: 14px;
+
+color: #334155;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 166 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px 0px;
+gap: 10px;
+
+width: 32px;
+height: 32px;
+
+background: #FFFFFF;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* 5 */
+
+width: 13px;
+height: 25px;
+
+/* font-family/lato/headdings/bold-700/h1 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 700;
+font-size: 24px;
+line-height: 29px;
+text-align: center;
+letter-spacing: -0.01em;
+
+color: #CC8B00;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Fiscalizações em andamento */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 16px;
+gap: 16px;
+
+width: 192px;
+height: 120px;
+
+background: #FFFFFF;
+border-top: 4px solid #E65100;
+/* elevation/1 */
+box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.1);
+border-radius: 8px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Frame 167 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 8px;
+
+width: 161px;
+height: 34px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Icone_vazio */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 11px 7px;
+gap: 10px;
+
+width: 32px;
+height: 32px;
+
+background: #FFE0B2;
+border-radius: 8px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* overview */
+
+width: 16px;
+height: 16px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 4.17%;
+top: 12.5%;
+bottom: 4.17%;
+
+background: #E65100;
+
+
+/* Frame 166 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px 0px;
+gap: 10px;
+
+width: 121px;
+height: 34px;
+
+background: #FFFFFF;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Fiscalizações em curso */
+
+width: 121px;
+height: 14px;
+
+/* font-family/lato/bold-700/12-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 700;
+font-size: 12px;
+line-height: 14px;
+
+color: #334155;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 166 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px 0px;
+gap: 10px;
+
+width: 32px;
+height: 32px;
+
+background: #FFFFFF;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* 4 */
+
+width: 13px;
+height: 25px;
+
+/* font-family/lato/headdings/bold-700/h1 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 700;
+font-size: 24px;
+line-height: 29px;
+text-align: center;
+letter-spacing: -0.01em;
+
+color: #E65100;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Informativos em aberto */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 16px;
+gap: 16px;
+
+width: 264px;
+height: 120px;
+
+background: #E6F4EA;
+border-top: 4px solid #1B5E20;
+/* elevation/1 */
+box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.1);
+border-radius: 8px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+
+/* Frame 171 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 8px;
+
+width: 230px;
+height: 88px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 178 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 8px;
+
+width: 230px;
+height: 24px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 177 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 8px;
+
+width: 142px;
+height: 24px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 169 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 8px;
+
+width: 142px;
+height: 24px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 167 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 8px;
+
+width: 142px;
+height: 24px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Icone_vazio */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 11px 7px;
+gap: 10px;
+
+width: 24px;
+height: 24px;
+
+background: #81C784;
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Certidão liberatória */
+
+width: 16px;
+height: 16px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+height: 15.33px;
+left: 12.5%;
+right: 8.33%;
+top: calc(50% - 15.33px/2 + 1.5px);
+
+background: #1B5E20;
+
+
+/* Frame 166 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px 0px;
+gap: 10px;
+
+width: 110px;
+height: 24px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Certidão Liberatória */
+
+width: 110px;
+height: 14px;
+
+/* font-family/lato/bold-700/12-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 700;
+font-size: 12px;
+line-height: 14px;
+
+color: #334155;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 175 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 8px;
+
+width: 80px;
+height: 24px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 167 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 8px;
+
+width: 80px;
+height: 24px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Icone_vazio */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 8px;
+
+width: 80px;
+height: 24px;
+
+background: #F2F4F7;
+border: 1px solid #CCD4E0;
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 179 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 64px;
+height: 12px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 180 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 10px;
+
+width: 64px;
+height: 12px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 181 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 8px;
+
+width: 64px;
+height: 12px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Pendências */
+
+width: 50px;
+height: 10px;
+
+/* font-family/lato/regular-400/caption */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 10px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 10px */
+
+color: #334155;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* 0 */
+
+width: 6px;
+height: 12px;
+
+/* font-family/lato/bold-700/caption */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 700;
+font-size: 10px;
+line-height: 12px;
+/* idêntico à altura da caixa */
+
+color: #334155;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 182 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 8px;
+
+width: 230px;
+height: 56px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 167 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 8px;
+
+width: 230px;
+height: 24px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Icone_vazio */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 11px 7px;
+gap: 10px;
+
+width: 24px;
+height: 24px;
+
+background: #C8E6C9;
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* check_circle */
+
+width: 16px;
+height: 16px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 8.34%;
+right: 8.33%;
+top: 8.34%;
+bottom: 8.33%;
+
+background: #1B5E20;
+
+
+/* Frame 166 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px 0px;
+gap: 10px;
+
+width: 102px;
+height: 24px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Válida até 26/10/2026 */
+
+width: 102px;
+height: 10px;
+
+/* font-family/lato/semibold-600/caption */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 600;
+font-size: 10px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 10px */
+
+color: #334155;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 179 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 8px;
+
+width: 230px;
+height: 24px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Icone_vazio */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 11px 7px;
+gap: 10px;
+
+width: 24px;
+height: 24px;
+
+background: #C8E6C9;
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* check_circle */
+
+width: 16px;
+height: 16px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 8.34%;
+right: 8.33%;
+top: 8.34%;
+bottom: 8.33%;
+
+background: #1B5E20;
+
+
+/* Frame 166 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px 0px;
+gap: 10px;
+
+width: 105px;
+height: 24px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Apta para nova emissão */
+
+width: 105px;
+height: 10px;
+
+/* font-family/lato/semibold-600/caption */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 600;
+font-size: 10px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 10px */
+
+color: #334155;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* _Card
+
+<p>Utilize para agrupar informações relacionadas em uma mesma seção, mantendo hierarquia visual clara. Evite excesso de conteúdo ou múltiplas ações concorrentes dentro do mesmo card.</p>
+*/
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 24px;
+gap: 24px;
+
+width: 1096px;
+height: 370px;
+
+background: #FFFFFF;
+border: 1px solid #CCD4E0;
+border-radius: 8px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+z-index: 2;
+
+
+/* Slot */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 24px;
+isolation: isolate;
+
+width: 1048px;
+height: 322px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* row */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 8px;
+
+width: 1048px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+z-index: 2;
+
+
+/* Próximas coletas */
+
+width: 284px;
+height: 20px;
+
+/* font-family/lato/headdings/bold-700/h2 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 700;
+font-size: 20px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 20px */
+letter-spacing: -0.01em;
+
+color: #005086;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* _TableBody */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+
+width: 1048px;
+height: 240px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+z-index: 1;
+
+
+/* td */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+isolation: isolate;
+
+width: 40px;
+height: 240px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* _Table_Head */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 14px 8px;
+gap: 8px;
+
+width: 40px;
+height: 48px;
+
+border-bottom: 1px solid #CCD4E0;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+z-index: 4;
+
+
+/* _Checkbox
+
+<p>Utilize para múltiplas seleções independentes. Labels devem ser objetivas e facilmente compreensíveis.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 6px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Título */
+
+display: none;
+width: 146px;
+height: 20px;
+
+/* font-family/lato/bold-700/14-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 700;
+font-size: 14px;
+line-height: 17px;
+display: flex;
+align-items: center;
+
+color: #1E293B;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 1;
+
+
+/* _Table_Button_Filter */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-end;
+padding: 0px;
+gap: 4px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* _SuplementarButton */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 2px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+background: #F2F4F7;
+border-radius: 9999px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* _Table_Button_Filter_More */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-end;
+padding: 0px;
+gap: 4px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+
+/* _Table_Cell */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 14px 8px;
+gap: 8px;
+
+width: 40px;
+height: 48px;
+
+background: #E6F2F9;
+border-bottom: 1px solid #CCD4E0;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+z-index: 3;
+
+
+/* _SuplementarButton */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 2px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+background: #F2F4F7;
+border-radius: 9999px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* _BadgeStatus */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 4px 8px;
+gap: 4px;
+
+width: 20px;
+height: 20px;
+
+background: #E6F2F9;
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* _Badge
+
+<p>Utilize para indicar quantidade, notificações ou status. Evite excesso de destaque visual e prefira números resumidos quando necessário.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 4px;
+
+display: none;
+width: 14px;
+min-width: 14px;
+height: 14px;
+
+background: #0068AB;
+border-radius: 9999px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* info */
+
+display: none;
+width: 12px;
+height: 12px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Label */
+
+display: none;
+width: 29px;
+height: 12px;
+
+/* font-family/lato/medium-500/caption */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 500;
+font-size: 12px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 12px */
+
+color: #003D64;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Slot */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 4px;
+
+display: none;
+width: 298.67px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 1;
+
+
+/* _Table_Cell */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 14px 8px;
+gap: 8px;
+
+width: 40px;
+height: 48px;
+
+background: #FFFFFF;
+border-bottom: 1px solid #CCD4E0;
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+z-index: 2;
+
+
+/* _SuplementarButton */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 2px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+background: #F2F4F7;
+border-radius: 9999px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* _BadgeStatus */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 4px 8px;
+gap: 4px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+background: #F2F4F7;
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Slot */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 4px;
+
+display: none;
+width: 298.67px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 1;
+
+
+/* _Table_Cell */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 14px 8px;
+gap: 8px;
+
+width: 40px;
+height: 48px;
+
+background: #FFFFFF;
+border-bottom: 1px solid #CCD4E0;
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+align-self: stretch;
+flex-grow: 0;
+z-index: 1;
+
+
+/* _SuplementarButton */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 2px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+background: #F2F4F7;
+border-radius: 9999px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* _BadgeStatus */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 4px 8px;
+gap: 4px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+background: #F2F4F7;
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Slot */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 4px;
+
+display: none;
+width: 298.67px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 1;
+
+
+/* _Table_Cell */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 14px 8px;
+gap: 8px;
+
+width: 40px;
+height: 48px;
+
+background: #FFFFFF;
+border-bottom: 1px solid #CCD4E0;
+
+/* Auto layout por dentro */
+flex: none;
+order: 4;
+align-self: stretch;
+flex-grow: 0;
+z-index: 0;
+
+
+/* _SuplementarButton */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 2px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+background: #F2F4F7;
+border-radius: 9999px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* _BadgeStatus */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 4px 8px;
+gap: 4px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+background: #F2F4F7;
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Slot */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 4px;
+
+display: none;
+width: 298.67px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 1;
+
+
+/* td */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+isolation: isolate;
+
+width: 41px;
+height: 240px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* _Table_Head */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 14px 8px;
+gap: 8px;
+
+width: 41px;
+height: 48px;
+
+border-bottom: 1px solid #CCD4E0;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+z-index: 4;
+
+
+/* _Checkbox
+
+<p>Utilize para múltiplas seleções independentes. Labels devem ser objetivas e facilmente compreensíveis.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 6px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Título */
+
+display: none;
+width: 146px;
+height: 20px;
+
+/* font-family/lato/bold-700/14-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 700;
+font-size: 14px;
+line-height: 17px;
+display: flex;
+align-items: center;
+
+color: #1E293B;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 1;
+
+
+/* _Table_Button_Filter */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-end;
+padding: 0px;
+gap: 4px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* _SuplementarButton */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 2px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+background: #F2F4F7;
+border-radius: 9999px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* _Table_Button_Filter_More */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-end;
+padding: 0px;
+gap: 4px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+
+/* _Table_Cell */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 14px 8px;
+gap: 8px;
+
+width: 41px;
+height: 48px;
+
+background: #E6F2F9;
+border-bottom: 1px solid #CCD4E0;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+z-index: 3;
+
+
+/* _SuplementarButton */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 2px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+background: #F2F4F7;
+border-radius: 9999px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Star */
+
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 14.33%;
+right: 14.33%;
+top: 15.1%;
+bottom: 16.76%;
+
+background: #334155;
+
+
+/* Slot */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 4px;
+
+display: none;
+width: 298.67px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 1;
+
+
+/* _Table_Cell */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 14px 8px;
+gap: 8px;
+
+width: 41px;
+height: 48px;
+
+background: #FFFFFF;
+border-bottom: 1px solid #CCD4E0;
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+z-index: 2;
+
+
+/* _SuplementarButton */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 2px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+background: #F2F4F7;
+border-radius: 9999px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Star */
+
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 14.33%;
+right: 14.33%;
+top: 15.1%;
+bottom: 16.76%;
+
+background: #FF9800;
+
+
+/* Slot */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 4px;
+
+display: none;
+width: 298.67px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 1;
+
+
+/* _Table_Cell */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 14px 8px;
+gap: 8px;
+
+width: 41px;
+height: 48px;
+
+background: #FFFFFF;
+border-bottom: 1px solid #CCD4E0;
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+align-self: stretch;
+flex-grow: 0;
+z-index: 1;
+
+
+/* _SuplementarButton */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 2px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+background: #F2F4F7;
+border-radius: 9999px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Star */
+
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 14.33%;
+right: 14.33%;
+top: 15.1%;
+bottom: 16.76%;
+
+background: #334155;
+
+
+/* Slot */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 4px;
+
+display: none;
+width: 298.67px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 1;
+
+
+/* _Table_Cell */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 14px 8px;
+gap: 8px;
+
+width: 41px;
+height: 48px;
+
+background: #FFFFFF;
+border-bottom: 1px solid #CCD4E0;
+
+/* Auto layout por dentro */
+flex: none;
+order: 4;
+align-self: stretch;
+flex-grow: 0;
+z-index: 0;
+
+
+/* _SuplementarButton */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 2px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+background: #F2F4F7;
+border-radius: 9999px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Star */
+
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 14.33%;
+right: 14.33%;
+top: 15.1%;
+bottom: 16.76%;
+
+background: #334155;
+
+
+/* Slot */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 4px;
+
+display: none;
+width: 298.67px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 1;
+
+
+/* td */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+isolation: isolate;
+
+width: 100px;
+height: 240px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* _Table_Head */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 14px 8px;
+gap: 8px;
+
+width: 100px;
+height: 48px;
+
+border-bottom: 1px solid #CCD4E0;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+z-index: 4;
+
+
+/* _Checkbox
+
+<p>Utilize para múltiplas seleções independentes. Labels devem ser objetivas e facilmente compreensíveis.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 6px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Título */
+
+width: 84px;
+height: 20px;
+
+/* font-family/lato/bold-700/14-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 700;
+font-size: 14px;
+line-height: 17px;
+display: flex;
+align-items: center;
+
+color: #1E293B;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 1;
+
+
+/* _Table_Button_Filter */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-end;
+padding: 0px;
+gap: 4px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* _SuplementarButton */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 2px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+background: #F2F4F7;
+border-radius: 9999px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* _Table_Button_Filter_More */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-end;
+padding: 0px;
+gap: 4px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+
+/* _Table_Cell */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 14px 8px;
+gap: 8px;
+
+width: 100px;
+height: 48px;
+
+background: #E6F2F9;
+border-bottom: 1px solid #CCD4E0;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+z-index: 3;
+
+
+/* _SuplementarButton */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 2px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+background: #F2F4F7;
+border-radius: 9999px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* _Checkbox
+
+<p>Utilize para múltiplas seleções independentes. Labels devem ser objetivas e facilmente compreensíveis.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 6px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Slot */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 4px;
+
+width: 84px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 1;
+
+
+/* CACO */
+
+width: 84px;
+height: 17px;
+
+/* font-family/lato/bold-700/14-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 700;
+font-size: 14px;
+line-height: 17px;
+/* idêntico à altura da caixa */
+
+color: #5A7295;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* _Table_Cell */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 14px 8px;
+gap: 8px;
+
+width: 100px;
+height: 48px;
+
+background: #FFFFFF;
+border-bottom: 1px solid #CCD4E0;
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+z-index: 2;
+
+
+/* _SuplementarButton */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 2px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+background: #F2F4F7;
+border-radius: 9999px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* _Checkbox
+
+<p>Utilize para múltiplas seleções independentes. Labels devem ser objetivas e facilmente compreensíveis.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 6px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Slot */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 4px;
+
+width: 84px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 1;
+
+
+/* e-CONTAS */
+
+width: 84px;
+height: 14px;
+
+/* font-family/lato/regular-400/14-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 14px */
+
+color: #5A7295;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* _Table_Cell */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 14px 8px;
+gap: 8px;
+
+width: 100px;
+height: 48px;
+
+background: #FFFFFF;
+border-bottom: 1px solid #CCD4E0;
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+align-self: stretch;
+flex-grow: 0;
+z-index: 1;
+
+
+/* _SuplementarButton */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 2px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+background: #F2F4F7;
+border-radius: 9999px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* _Checkbox
+
+<p>Utilize para múltiplas seleções independentes. Labels devem ser objetivas e facilmente compreensíveis.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 6px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Slot */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 4px;
+
+width: 84px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 1;
+
+
+/* Integra */
+
+width: 84px;
+height: 14px;
+
+/* font-family/lato/regular-400/14-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 14px */
+
+color: #5A7295;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* _Table_Cell */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 14px 8px;
+gap: 8px;
+
+width: 100px;
+height: 48px;
+
+background: #FFFFFF;
+border-bottom: 1px solid #CCD4E0;
+
+/* Auto layout por dentro */
+flex: none;
+order: 4;
+align-self: stretch;
+flex-grow: 0;
+z-index: 0;
+
+
+/* _SuplementarButton */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 2px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+background: #F2F4F7;
+border-radius: 9999px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* _Checkbox
+
+<p>Utilize para múltiplas seleções independentes. Labels devem ser objetivas e facilmente compreensíveis.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 6px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Slot */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 4px;
+
+width: 84px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 1;
+
+
+/* SGA */
+
+width: 84px;
+height: 14px;
+
+/* font-family/lato/regular-400/14-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 14px */
+
+color: #5A7295;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* td */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+isolation: isolate;
+
+width: 72px;
+height: 240px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* _Table_Head */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 14px 8px;
+gap: 8px;
+
+width: 72px;
+height: 48px;
+
+border-bottom: 1px solid #CCD4E0;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+z-index: 4;
+
+
+/* _Checkbox
+
+<p>Utilize para múltiplas seleções independentes. Labels devem ser objetivas e facilmente compreensíveis.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 6px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Título */
+
+width: 56px;
+height: 20px;
+
+/* font-family/lato/bold-700/14-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 700;
+font-size: 14px;
+line-height: 17px;
+display: flex;
+align-items: center;
+
+color: #1E293B;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 1;
+
+
+/* _Table_Button_Filter */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-end;
+padding: 0px;
+gap: 4px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* _SuplementarButton */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 2px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+background: #F2F4F7;
+border-radius: 9999px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* _Table_Button_Filter_More */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-end;
+padding: 0px;
+gap: 4px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+
+/* _Table_Cell */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 14px 8px;
+gap: 8px;
+
+width: 72px;
+height: 48px;
+
+background: #E6F2F9;
+border-bottom: 1px solid #CCD4E0;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+z-index: 3;
+
+
+/* _SuplementarButton */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 2px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+background: #F2F4F7;
+border-radius: 9999px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* _Checkbox
+
+<p>Utilize para múltiplas seleções independentes. Labels devem ser objetivas e facilmente compreensíveis.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 6px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Slot */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 4px;
+
+width: 56px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 1;
+
+
+/* 3503 */
+
+width: 56px;
+height: 17px;
+
+/* font-family/lato/bold-700/14-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 700;
+font-size: 14px;
+line-height: 17px;
+/* idêntico à altura da caixa */
+
+color: #5A7295;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* _Table_Cell */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 14px 8px;
+gap: 8px;
+
+width: 72px;
+height: 48px;
+
+background: #FFFFFF;
+border-bottom: 1px solid #CCD4E0;
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+z-index: 2;
+
+
+/* _SuplementarButton */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 2px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+background: #F2F4F7;
+border-radius: 9999px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* _Checkbox
+
+<p>Utilize para múltiplas seleções independentes. Labels devem ser objetivas e facilmente compreensíveis.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 6px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Slot */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 4px;
+
+width: 56px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 1;
+
+
+/* 8357 */
+
+width: 56px;
+height: 14px;
+
+/* font-family/lato/regular-400/14-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 14px */
+
+color: #5A7295;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* _Table_Cell */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 14px 8px;
+gap: 8px;
+
+width: 72px;
+height: 48px;
+
+background: #FFFFFF;
+border-bottom: 1px solid #CCD4E0;
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+align-self: stretch;
+flex-grow: 0;
+z-index: 1;
+
+
+/* _SuplementarButton */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 2px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+background: #F2F4F7;
+border-radius: 9999px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* _Checkbox
+
+<p>Utilize para múltiplas seleções independentes. Labels devem ser objetivas e facilmente compreensíveis.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 6px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Slot */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 4px;
+
+width: 56px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 1;
+
+
+/* 3503 */
+
+width: 56px;
+height: 14px;
+
+/* font-family/lato/regular-400/14-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 14px */
+
+color: #5A7295;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* _Table_Cell */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 14px 8px;
+gap: 8px;
+
+width: 72px;
+height: 48px;
+
+background: #FFFFFF;
+border-bottom: 1px solid #CCD4E0;
+
+/* Auto layout por dentro */
+flex: none;
+order: 4;
+align-self: stretch;
+flex-grow: 0;
+z-index: 0;
+
+
+/* _SuplementarButton */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 2px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+background: #F2F4F7;
+border-radius: 9999px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* _Checkbox
+
+<p>Utilize para múltiplas seleções independentes. Labels devem ser objetivas e facilmente compreensíveis.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 6px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Slot */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 4px;
+
+width: 56px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 1;
+
+
+/* 40983 */
+
+width: 56px;
+height: 14px;
+
+/* font-family/lato/regular-400/14-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 14px */
+
+color: #5A7295;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* td */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+isolation: isolate;
+
+width: 382px;
+height: 240px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+
+/* _Table_Head */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 14px 8px;
+gap: 8px;
+
+width: 382px;
+height: 48px;
+
+border-bottom: 1px solid #CCD4E0;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+z-index: 4;
+
+
+/* _Checkbox
+
+<p>Utilize para múltiplas seleções independentes. Labels devem ser objetivas e facilmente compreensíveis.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 6px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Título */
+
+width: 366px;
+height: 20px;
+
+/* font-family/lato/bold-700/14-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 700;
+font-size: 14px;
+line-height: 17px;
+display: flex;
+align-items: center;
+
+color: #1E293B;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 1;
+
+
+/* _Table_Button_Filter */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-end;
+padding: 0px;
+gap: 4px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* _SuplementarButton */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 2px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+background: #F2F4F7;
+border-radius: 9999px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* _Table_Button_Filter_More */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-end;
+padding: 0px;
+gap: 4px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+
+/* _Table_Cell */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 14px 8px;
+gap: 8px;
+
+width: 382px;
+height: 48px;
+
+background: #E6F2F9;
+border-bottom: 1px solid #CCD4E0;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+z-index: 3;
+
+
+/* _SuplementarButton */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 2px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+background: #F2F4F7;
+border-radius: 9999px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* _Checkbox
+
+<p>Utilize para múltiplas seleções independentes. Labels devem ser objetivas e facilmente compreensíveis.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 6px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Slot */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 4px;
+
+width: 366px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 1;
+
+
+/* Obras Públicas - Solicitação de informaçoes */
+
+width: 271px;
+height: 17px;
+
+/* font-family/lato/bold-700/14-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 700;
+font-size: 14px;
+line-height: 17px;
+/* idêntico à altura da caixa */
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* _Chip
+
+<p>Use para representar categorias, filtros, status ou seleções rápidas. Prefira textos curtos e evite excesso de chips simultaneamente para não comprometer a leitura.</p>
+*/
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 2px 4px;
+gap: 4px;
+
+width: 34px;
+height: 16px;
+
+background: #E6F2F9;
+border: 1px solid #0068AB;
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* icon */
+
+display: none;
+width: 14px;
+height: 14px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Label */
+
+width: 24px;
+height: 10px;
+
+/* font-family/lato/medium-500/12-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 500;
+font-size: 10px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 10px */
+
+color: #0068AB;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* cancel */
+
+display: none;
+width: 16px;
+height: 16px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* _Table_Cell */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 14px 8px;
+gap: 8px;
+
+width: 382px;
+height: 48px;
+
+background: #FFFFFF;
+border-bottom: 1px solid #CCD4E0;
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+z-index: 2;
+
+
+/* _SuplementarButton */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 2px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+background: #F2F4F7;
+border-radius: 9999px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* _Checkbox
+
+<p>Utilize para múltiplas seleções independentes. Labels devem ser objetivas e facilmente compreensíveis.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 6px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Slot */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 4px;
+
+width: 366px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 1;
+
+
+/* Requerimento de Análise Técnica de Aposentadoria */
+
+width: 366px;
+height: 14px;
+
+/* font-family/lato/regular-400/14-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 14px */
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* _Table_Cell */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 14px 8px;
+gap: 8px;
+
+width: 382px;
+height: 48px;
+
+background: #FFFFFF;
+border-bottom: 1px solid #CCD4E0;
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+align-self: stretch;
+flex-grow: 0;
+z-index: 1;
+
+
+/* _SuplementarButton */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 2px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+background: #F2F4F7;
+border-radius: 9999px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* _Checkbox
+
+<p>Utilize para múltiplas seleções independentes. Labels devem ser objetivas e facilmente compreensíveis.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 6px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Slot */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 4px;
+
+width: 366px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 1;
+
+
+/* Admissão de pessoal */
+
+width: 366px;
+height: 14px;
+
+/* font-family/lato/regular-400/14-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 14px */
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* _Table_Cell */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 14px 8px;
+gap: 8px;
+
+width: 382px;
+height: 48px;
+
+background: #FFFFFF;
+border-bottom: 1px solid #CCD4E0;
+
+/* Auto layout por dentro */
+flex: none;
+order: 4;
+align-self: stretch;
+flex-grow: 0;
+z-index: 0;
+
+
+/* _SuplementarButton */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 2px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+background: #F2F4F7;
+border-radius: 9999px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* _Checkbox
+
+<p>Utilize para múltiplas seleções independentes. Labels devem ser objetivas e facilmente compreensíveis.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 6px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Slot */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 4px;
+
+width: 366px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 1;
+
+
+/* Fechamento do SIM-AM de outubro de 2025 */
+
+width: 366px;
+height: 14px;
+
+/* font-family/lato/regular-400/14-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 14px */
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* td */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+isolation: isolate;
+
+width: 156px;
+height: 240px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 5;
+flex-grow: 0;
+
+
+/* _Table_Head */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 14px 8px;
+gap: 8px;
+
+width: 156px;
+height: 48px;
+
+border-bottom: 1px solid #CCD4E0;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+z-index: 4;
+
+
+/* _Checkbox
+
+<p>Utilize para múltiplas seleções independentes. Labels devem ser objetivas e facilmente compreensíveis.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 6px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Título */
+
+width: 140px;
+height: 20px;
+
+/* font-family/lato/bold-700/14-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 700;
+font-size: 14px;
+line-height: 17px;
+display: flex;
+align-items: center;
+
+color: #1E293B;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 1;
+
+
+/* _Table_Button_Filter */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-end;
+padding: 0px;
+gap: 4px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* _SuplementarButton */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 2px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+background: #F2F4F7;
+border-radius: 9999px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* _Table_Button_Filter_More */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-end;
+padding: 0px;
+gap: 4px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+
+/* _Table_Cell */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 14px 8px;
+gap: 8px;
+
+width: 156px;
+height: 48px;
+
+background: #E6F2F9;
+border-bottom: 1px solid #CCD4E0;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+z-index: 3;
+
+
+/* _SuplementarButton */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 2px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+background: #F2F4F7;
+border-radius: 9999px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* _Checkbox
+
+<p>Utilize para múltiplas seleções independentes. Labels devem ser objetivas e facilmente compreensíveis.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 6px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Slot */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 4px;
+
+width: 140px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 1;
+
+
+/* 28/02/2026 */
+
+width: 140px;
+height: 17px;
+
+/* font-family/lato/bold-700/14-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 700;
+font-size: 14px;
+line-height: 17px;
+/* idêntico à altura da caixa */
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* _Table_Cell */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 14px 8px;
+gap: 8px;
+
+width: 156px;
+height: 48px;
+
+background: #FFFFFF;
+border-bottom: 1px solid #CCD4E0;
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+z-index: 2;
+
+
+/* _SuplementarButton */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 2px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+background: #F2F4F7;
+border-radius: 9999px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* _Checkbox
+
+<p>Utilize para múltiplas seleções independentes. Labels devem ser objetivas e facilmente compreensíveis.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 6px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Slot */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 4px;
+
+width: 140px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 1;
+
+
+/* 28/02/2026 */
+
+width: 140px;
+height: 14px;
+
+/* font-family/lato/regular-400/14-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 14px */
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* _Table_Cell */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 14px 8px;
+gap: 8px;
+
+width: 156px;
+height: 48px;
+
+background: #FFFFFF;
+border-bottom: 1px solid #CCD4E0;
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+align-self: stretch;
+flex-grow: 0;
+z-index: 1;
+
+
+/* _SuplementarButton */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 2px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+background: #F2F4F7;
+border-radius: 9999px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* _Checkbox
+
+<p>Utilize para múltiplas seleções independentes. Labels devem ser objetivas e facilmente compreensíveis.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 6px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Slot */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 4px;
+
+width: 140px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 1;
+
+
+/* 28/02/2026 */
+
+width: 140px;
+height: 14px;
+
+/* font-family/lato/regular-400/14-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 14px */
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* _Table_Cell */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 14px 8px;
+gap: 8px;
+
+width: 156px;
+height: 48px;
+
+background: #FFFFFF;
+border-bottom: 1px solid #CCD4E0;
+
+/* Auto layout por dentro */
+flex: none;
+order: 4;
+align-self: stretch;
+flex-grow: 0;
+z-index: 0;
+
+
+/* _SuplementarButton */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 2px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+background: #F2F4F7;
+border-radius: 9999px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* _Checkbox
+
+<p>Utilize para múltiplas seleções independentes. Labels devem ser objetivas e facilmente compreensíveis.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 6px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Slot */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 4px;
+
+width: 140px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 1;
+
+
+/* 28/02/2026 */
+
+width: 140px;
+height: 14px;
+
+/* font-family/lato/regular-400/14-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 14px */
+
+color: #000000;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* td */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+isolation: isolate;
+
+width: 169px;
+height: 240px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 6;
+flex-grow: 0;
+
+
+/* _Table_Head */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 14px 8px;
+gap: 8px;
+
+width: 169px;
+height: 48px;
+
+border-bottom: 1px solid #CCD4E0;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+z-index: 4;
+
+
+/* _Checkbox
+
+<p>Utilize para múltiplas seleções independentes. Labels devem ser objetivas e facilmente compreensíveis.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 6px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Título */
+
+width: 153px;
+height: 20px;
+
+/* font-family/lato/bold-700/14-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 700;
+font-size: 14px;
+line-height: 17px;
+display: flex;
+align-items: center;
+
+color: #1E293B;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 1;
+
+
+/* _Table_Button_Filter */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-end;
+padding: 0px;
+gap: 4px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* _SuplementarButton */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 2px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+background: #F2F4F7;
+border-radius: 9999px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* _Table_Button_Filter_More */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-end;
+padding: 0px;
+gap: 4px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+
+/* _Table_Cell */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 14px 8px;
+gap: 8px;
+
+width: 169px;
+height: 48px;
+
+background: #E6F2F9;
+border-bottom: 1px solid #CCD4E0;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+z-index: 3;
+
+
+/* _SuplementarButton */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 2px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+background: #F2F4F7;
+border-radius: 9999px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* _Checkbox
+
+<p>Utilize para múltiplas seleções independentes. Labels devem ser objetivas e facilmente compreensíveis.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 6px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Slot */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 4px;
+
+width: 153px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 1;
+
+
+/* _Chip
+
+<p>Use para representar categorias, filtros, status ou seleções rápidas. Prefira textos curtos e evite excesso de chips simultaneamente para não comprometer a leitura.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 2px 4px;
+gap: 4px;
+
+width: 43px;
+height: 14px;
+
+background: #E53935;
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* icon */
+
+display: none;
+width: 14px;
+height: 14px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Label */
+
+width: 35px;
+height: 10px;
+
+/* font-family/lato/medium-500/12-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 500;
+font-size: 10px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 10px */
+
+color: #FFFFFF;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* cancel */
+
+display: none;
+width: 16px;
+height: 16px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* _Table_Cell */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 14px 8px;
+gap: 8px;
+
+width: 169px;
+height: 48px;
+
+background: #FFFFFF;
+border-bottom: 1px solid #CCD4E0;
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+z-index: 2;
+
+
+/* _SuplementarButton */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 2px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+background: #F2F4F7;
+border-radius: 9999px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* _Checkbox
+
+<p>Utilize para múltiplas seleções independentes. Labels devem ser objetivas e facilmente compreensíveis.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 6px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Slot */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 4px;
+
+width: 153px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 1;
+
+
+/* _Chip
+
+<p>Use para representar categorias, filtros, status ou seleções rápidas. Prefira textos curtos e evite excesso de chips simultaneamente para não comprometer a leitura.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 2px 4px;
+gap: 4px;
+
+width: 51px;
+height: 14px;
+
+background: #01579B;
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* icon */
+
+display: none;
+width: 14px;
+height: 14px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Label */
+
+width: 43px;
+height: 10px;
+
+/* font-family/lato/medium-500/12-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 500;
+font-size: 10px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 10px */
+
+color: #FFFFFF;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* cancel */
+
+display: none;
+width: 16px;
+height: 16px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* _Table_Cell */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 14px 8px;
+gap: 8px;
+
+width: 169px;
+height: 48px;
+
+background: #FFFFFF;
+border-bottom: 1px solid #CCD4E0;
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+align-self: stretch;
+flex-grow: 0;
+z-index: 1;
+
+
+/* _SuplementarButton */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 2px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+background: #F2F4F7;
+border-radius: 9999px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* _Checkbox
+
+<p>Utilize para múltiplas seleções independentes. Labels devem ser objetivas e facilmente compreensíveis.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 6px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Slot */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 4px;
+
+width: 153px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 1;
+
+
+/* _Chip
+
+<p>Use para representar categorias, filtros, status ou seleções rápidas. Prefira textos curtos e evite excesso de chips simultaneamente para não comprometer a leitura.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 2px 4px;
+gap: 4px;
+
+width: 51px;
+height: 14px;
+
+background: #01579B;
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* icon */
+
+display: none;
+width: 14px;
+height: 14px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Label */
+
+width: 43px;
+height: 10px;
+
+/* font-family/lato/medium-500/12-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 500;
+font-size: 10px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 10px */
+
+color: #FFFFFF;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* cancel */
+
+display: none;
+width: 16px;
+height: 16px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* _Table_Cell */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 14px 8px;
+gap: 8px;
+
+width: 169px;
+height: 48px;
+
+background: #FFFFFF;
+border-bottom: 1px solid #CCD4E0;
+
+/* Auto layout por dentro */
+flex: none;
+order: 4;
+align-self: stretch;
+flex-grow: 0;
+z-index: 0;
+
+
+/* _SuplementarButton */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 2px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+background: #F2F4F7;
+border-radius: 9999px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* _Checkbox
+
+<p>Utilize para múltiplas seleções independentes. Labels devem ser objetivas e facilmente compreensíveis.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 6px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Slot */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 4px;
+
+width: 153px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 1;
+
+
+/* _Chip
+
+<p>Use para representar categorias, filtros, status ou seleções rápidas. Prefira textos curtos e evite excesso de chips simultaneamente para não comprometer a leitura.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 2px 4px;
+gap: 4px;
+
+width: 51px;
+height: 14px;
+
+background: #01579B;
+border-radius: 4px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* icon */
+
+display: none;
+width: 14px;
+height: 14px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Label */
+
+width: 43px;
+height: 10px;
+
+/* font-family/lato/medium-500/12-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 500;
+font-size: 10px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 10px */
+
+color: #FFFFFF;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* cancel */
+
+display: none;
+width: 16px;
+height: 16px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* td */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+isolation: isolate;
+
+width: 88px;
+height: 240px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 7;
+flex-grow: 0;
+
+
+/* _Table_Head */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 14px 8px;
+gap: 8px;
+
+width: 88px;
+height: 48px;
+
+border-bottom: 1px solid #CCD4E0;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+z-index: 4;
+
+
+/* Título */
+
+width: 72px;
+height: 20px;
+
+/* font-family/lato/bold-700/14-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 700;
+font-size: 14px;
+line-height: 17px;
+display: flex;
+align-items: center;
+
+color: #1E293B;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* _Table_Button_Filter */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-end;
+padding: 0px;
+gap: 4px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* _SuplementarButton */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 2px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+background: #F2F4F7;
+border-radius: 9999px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* _Table_Button_Filter_More */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-end;
+padding: 0px;
+gap: 4px;
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* _Table_Cell */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: flex-end;
+align-items: center;
+padding: 14px 8px;
+gap: 8px;
+
+width: 88px;
+height: 48px;
+
+background: #E6F2F9;
+border-bottom: 1px solid #CCD4E0;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+z-index: 3;
+
+
+/* Slot */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: flex-end;
+align-items: center;
+padding: 0px;
+gap: 4px;
+
+width: 71px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Title */
+
+width: 71px;
+height: 17px;
+
+/* font-family/lato/bold-700/14-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 700;
+font-size: 14px;
+line-height: 17px;
+/* idêntico à altura da caixa */
+
+color: #005086;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* _Table_Cell */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: flex-end;
+align-items: center;
+padding: 14px 8px;
+gap: 8px;
+
+width: 88px;
+height: 48px;
+
+background: #FFFFFF;
+border-bottom: 1px solid #CCD4E0;
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+z-index: 2;
+
+
+/* Slot */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: flex-end;
+align-items: center;
+padding: 0px;
+gap: 4px;
+
+width: 71px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Title */
+
+width: 71px;
+height: 14px;
+
+/* font-family/lato/semibold-600/14-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 600;
+font-size: 14px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 14px */
+
+color: #005086;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* _Table_Cell */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: flex-end;
+align-items: center;
+padding: 14px 8px;
+gap: 8px;
+
+width: 88px;
+height: 48px;
+
+background: #FFFFFF;
+border-bottom: 1px solid #CCD4E0;
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+align-self: stretch;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Slot */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: flex-end;
+align-items: center;
+padding: 0px;
+gap: 4px;
+
+width: 71px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Title */
+
+width: 71px;
+height: 14px;
+
+/* font-family/lato/semibold-600/14-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 600;
+font-size: 14px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 14px */
+
+color: #005086;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* _Table_Cell */
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: flex-end;
+align-items: center;
+padding: 14px 8px;
+gap: 8px;
+
+width: 88px;
+height: 48px;
+
+background: #FFFFFF;
+border-bottom: 1px solid #CCD4E0;
+
+/* Auto layout por dentro */
+flex: none;
+order: 4;
+align-self: stretch;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Slot */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: flex-end;
+align-items: center;
+padding: 0px;
+gap: 4px;
+
+width: 71px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Title */
+
+width: 71px;
+height: 14px;
+
+/* font-family/lato/semibold-600/14-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 600;
+font-size: 14px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 14px */
+
+color: #005086;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* col */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-end;
+padding: 0px;
+gap: 4px;
+
+width: 1048px;
+height: 14px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Title */
+
+width: 86px;
+height: 14px;
+
+/* font-family/lato/semibold-600/14-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 600;
+font-size: 14px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 14px */
+
+color: #334155;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 162 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: flex-end;
+padding: 0px;
+gap: 24px;
+
+width: 1096px;
+height: 354px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Frame 3 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 24px;
+
+width: 1096px;
+height: 354px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* _Card
+
+<p>Utilize para agrupar informações relacionadas em uma mesma seção, mantendo hierarquia visual clara. Evite excesso de conteúdo ou múltiplas ações concorrentes dentro do mesmo card.</p>
+*/
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 24px;
+
+width: 1096px;
+height: 354px;
+
+background: #FFFFFF;
+border: 1px solid #CCD4E0;
+border-radius: 8px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Slot */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 24px;
+isolation: isolate;
+
+width: 1048px;
+height: 306px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* row */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 8px;
+
+width: 1048px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Próximas coletas */
+
+width: 113px;
+height: 20px;
+
+/* font-family/lato/headdings/bold-700/h2 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 700;
+font-size: 20px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 20px */
+letter-spacing: -0.01em;
+
+color: #005086;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 163 */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 24px;
+
+width: 1048px;
+height: 262px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+z-index: 0;
+
+
+/* content */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 8px;
+
+width: 1048px;
+height: 262px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* _Card
+
+<p>Utilize para agrupar informações relacionadas em uma mesma seção, mantendo hierarquia visual clara. Evite excesso de conteúdo ou múltiplas ações concorrentes dentro do mesmo card.</p>
+*/
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 16px;
+
+width: 1048px;
+height: 64px;
+
+background: #FFFFFF;
+border: 1px solid #CCD4E0;
+border-radius: 8px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Slot */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 24px;
+isolation: isolate;
+
+width: 1016px;
+height: 32px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* item */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 16px;
+
+width: 1016px;
+height: 32px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Star */
+
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 14.33%;
+right: 14.33%;
+top: 15.1%;
+bottom: 16.76%;
+
+background: #FF9800;
+
+
+/* col */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 4px;
+
+width: 893px;
+height: 32px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 1;
+
+
+/* Title */
+
+width: 320px;
+height: 14px;
+
+/* font-family/lato/semibold-600/14-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 600;
+font-size: 14px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 14px */
+
+color: #1E293B;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Title */
+
+width: 893px;
+height: 14px;
+
+/* font-family/lato/regular-400/12-120 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 120%;
+/* ou 14px */
+
+color: #5A7295;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* col */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-end;
+padding: 0px;
+gap: 4px;
+
+width: 71px;
+height: 32px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Title */
+
+width: 71px;
+height: 14px;
+
+/* font-family/lato/semibold-600/14-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 600;
+font-size: 14px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 14px */
+
+color: #005086;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* _Card
+
+<p>Utilize para agrupar informações relacionadas em uma mesma seção, mantendo hierarquia visual clara. Evite excesso de conteúdo ou múltiplas ações concorrentes dentro do mesmo card.</p>
+*/
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 16px;
+
+width: 1048px;
+height: 64px;
+
+background: #FFFFFF;
+border: 1px solid #CCD4E0;
+border-radius: 8px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Slot */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 24px;
+isolation: isolate;
+
+width: 1016px;
+height: 32px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* item */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 16px;
+
+width: 1016px;
+height: 32px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Star */
+
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 14.33%;
+right: 14.33%;
+top: 15.1%;
+bottom: 16.76%;
+
+background: #FF9800;
+
+
+/* col */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 4px;
+
+width: 893px;
+height: 32px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 1;
+
+
+/* Title */
+
+width: 307px;
+height: 14px;
+
+/* font-family/lato/semibold-600/14-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 600;
+font-size: 14px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 14px */
+
+color: #1E293B;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Title */
+
+width: 893px;
+height: 14px;
+
+/* font-family/lato/regular-400/12-120 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 120%;
+/* ou 14px */
+
+color: #5A7295;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* col */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-end;
+padding: 0px;
+gap: 4px;
+
+width: 71px;
+height: 32px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Title */
+
+width: 71px;
+height: 14px;
+
+/* font-family/lato/semibold-600/14-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 600;
+font-size: 14px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 14px */
+
+color: #005086;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* _Card
+
+<p>Utilize para agrupar informações relacionadas em uma mesma seção, mantendo hierarquia visual clara. Evite excesso de conteúdo ou múltiplas ações concorrentes dentro do mesmo card.</p>
+*/
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 16px;
+
+width: 1048px;
+height: 64px;
+
+background: #FFFFFF;
+border: 1px solid #CCD4E0;
+border-radius: 8px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Slot */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 24px;
+isolation: isolate;
+
+width: 1016px;
+height: 32px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* item */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 16px;
+
+width: 1016px;
+height: 32px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Star */
+
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 14.33%;
+right: 14.33%;
+top: 15.1%;
+bottom: 16.76%;
+
+background: #334155;
+
+
+/* col */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 4px;
+
+width: 893px;
+height: 32px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 1;
+
+
+/* Title */
+
+width: 327px;
+height: 14px;
+
+/* font-family/lato/semibold-600/14-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 600;
+font-size: 14px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 14px */
+
+color: #1E293B;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Title */
+
+width: 893px;
+height: 14px;
+
+/* font-family/lato/regular-400/12-120 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 120%;
+/* ou 14px */
+
+color: #5A7295;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* col */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-end;
+padding: 0px;
+gap: 4px;
+
+width: 71px;
+height: 32px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Title */
+
+width: 71px;
+height: 14px;
+
+/* font-family/lato/semibold-600/14-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 600;
+font-size: 14px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 14px */
+
+color: #005086;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* _Card
+
+<p>Utilize para agrupar informações relacionadas em uma mesma seção, mantendo hierarquia visual clara. Evite excesso de conteúdo ou múltiplas ações concorrentes dentro do mesmo card.</p>
+*/
+
+box-sizing: border-box;
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 16px;
+
+width: 1048px;
+height: 46px;
+
+background: #FFFFFF;
+border-radius: 8px;
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Slot */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 24px;
+isolation: isolate;
+
+width: 1016px;
+height: 14px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* item */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 16px;
+
+width: 1016px;
+height: 14px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+z-index: 0;
+
+
+/* error */
+
+display: none;
+width: 20px;
+height: 20px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* col */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 4px;
+
+width: 923px;
+height: 14px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 1;
+
+
+/* Title */
+
+display: none;
+width: 108px;
+height: 14px;
+
+/* font-family/lato/semibold-600/14-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 600;
+font-size: 14px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 14px */
+
+color: #1E293B;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Title */
+
+display: none;
+width: 887px;
+height: 14px;
+
+/* font-family/lato/regular-400/12-120 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 120%;
+/* ou 14px */
+
+color: #5A7295;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* col */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-end;
+padding: 0px;
+gap: 4px;
+
+width: 77px;
+height: 14px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Title */
+
+width: 77px;
+height: 14px;
+
+/* font-family/lato/semibold-600/14-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 600;
+font-size: 14px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 14px */
+
+color: #334155;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 163 */
+
+/* Layout automático */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 8px;
+
+width: 1096px;
+height: 64px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 4;
+align-self: stretch;
+flex-grow: 0;
+z-index: 0;
+
+
+/* _Page_Info */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: flex-end;
+padding: 0px 0px 16px;
+gap: 4px;
+
+width: 1096px;
+height: 28px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Tribunal de Contas do Estado do Paraná */
+
+width: 209px;
+height: 12px;
+
+/* font-family/lato/regular-400/12-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 12px */
+text-align: center;
+text-decoration-line: underline;
+
+color: #3399CC;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* - */
+
+width: 5px;
+height: 12px;
+
+/* font-family/lato/regular-400/12-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 12px */
+text-align: center;
+
+color: #5A7295;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Nome do sistema */
+
+width: 181px;
+height: 12px;
+
+/* font-family/lato/regular-400/12-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 12px */
+text-align: center;
+
+color: #5A7295;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* - */
+
+width: 5px;
+height: 12px;
+
+/* font-family/lato/regular-400/12-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 12px */
+text-align: center;
+
+color: #5A7295;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* v2026.01.1 */
+
+width: 61px;
+height: 12px;
+
+/* font-family/lato/regular-400/12-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 12px */
+text-align: center;
+
+color: #5A7295;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+
+/* _Page_Info */
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: flex-end;
+padding: 8px 0px;
+gap: 4px;
+
+width: 1096px;
+height: 28px;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* AMBIENTE DE DESENVOLVIMENTO */
+
+width: 199px;
+height: 12px;
+
+/* font-family/lato/regular-400/12-100 */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 12px */
+text-align: center;
+
+color: #005086;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* _Badge
+
+<p>Utilize para indicar quantidade, notificações ou status. Evite excesso de destaque visual e prefira números resumidos quando necessário.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 4px;
+
+position: relative;
+width: 14px;
+min-width: 14px;
+height: 14px;
+
+background: #0068AB;
+border-radius: 9999px;
+
+
+/* 0 */
+
+width: 6px;
+height: 10px;
+
+/* font-family/lato/regular-400/caption */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 10px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 10px */
+display: flex;
+align-items: center;
+text-align: center;
+
+color: #FFFFFF;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* _Badge
+
+<p>Utilize para indicar quantidade, notificações ou status. Evite excesso de destaque visual e prefira números resumidos quando necessário.</p>
+*/
+
+/* Layout automático */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 4px;
+
+position: relative;
+width: 14px;
+min-width: 14px;
+height: 14px;
+
+background: #0068AB;
+border-radius: 9999px;
+
+
+/* 0 */
+
+width: 6px;
+height: 10px;
+
+/* font-family/lato/regular-400/caption */
+font-family: 'Lato';
+font-style: normal;
+font-weight: 400;
+font-size: 10px;
+line-height: 100%;
+/* idêntico à altura da caixa ou 10px */
+display: flex;
+align-items: center;
+text-align: center;
+
+color: #FFFFFF;
+
+
+/* Auto layout por dentro */
+flex: none;
+order: 0;
+flex-grow: 1;
