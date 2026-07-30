@@ -47,7 +47,7 @@ Servidores e entidades jurisdicionadas ao Tribunal de Contas do Estado do Paran�
 
    ```env
    DATABASE_URL=postgres://usuario:senha@localhost:5432/nome_do_banco
-   SESSION_SECRET=uma_chave_secreta_longa
+   PORT=5000
    ```
 
 4. **Aplique o schema no banco de dados:**
@@ -94,12 +94,70 @@ O script faz stage de todas as alterações, cria o commit (com mensagem padrão
 
 ```
 artifacts/
-  api-server/          # Servidor Express (API REST)
-  comunicacao-unificada/  # Frontend web (React + Vite)
-  mockup-sandbox/      # Sandbox de componentes (design)
-packages/
-  db/                  # Schema Drizzle + migrações
-  api-spec/            # Spec OpenAPI + codegen
+  api-server/             # Servidor Express 5 (API REST)
+  comunicacao-unificada/  # Frontend web (React + Vite + Tailwind)
+  mockup-sandbox/         # Sandbox de componentes (design/protótipos)
+lib/
+  api-spec/               # Spec OpenAPI (openapi.yaml) + config do Orval
+  api-zod/                # Schemas Zod gerados a partir do spec (não editar manualmente)
+  api-client-react/       # Hooks React Query gerados a partir do spec (não editar manualmente)
+  db/                     # Schema Drizzle + configuração de migrações
 scripts/
-  sync-to-github.sh    # Script de sincronização com GitHub
+  sync-to-github.sh       # Script de sincronização com GitHub
 ```
+
+---
+
+## Telas do frontend
+
+| Rota | Descrição |
+|---|---|
+| `/login` | Entrada de autenticação |
+| `/` | Dashboard — resumo de demandas, eventos e certidões |
+| `/demandas` | Listagem de demandas em aberto |
+| `/demandas/:id` | Detalhe de uma demanda |
+| `/informativos` | Listagem de informativos institucionais |
+| `/informativos/:id` | Detalhe de um informativo |
+| `/calendario` | Calendário de eventos |
+| `/certidao` | Emissão de Certidão Liberatória |
+| `/favoritos` | Itens marcados como favoritos pelo usuário |
+
+---
+
+## Schema do banco de dados
+
+Tabelas gerenciadas pelo Drizzle ORM (`lib/db/src/schema/`):
+
+| Tabela | Conteúdo |
+|---|---|
+| `users` | Perfis de usuário e dados de autenticação |
+| `demandas` | Demandas jurídicas/administrativas |
+| `informativos` | Comunicados oficiais |
+| `calendar_events` | Eventos institucionais agendados |
+| `pendencias` | Tarefas pendentes do usuário |
+| `certidao_status` | Histórico de emissão de certidões |
+| `read_logs` | Registro de leituras por usuário |
+| `favorite_logs` | Registro de favoritos por usuário |
+
+---
+
+## Variáveis de ambiente
+
+| Variável | Obrigatória | Descrição |
+|---|---|---|
+| `DATABASE_URL` | ✅ | Connection string PostgreSQL |
+| `PORT` | ✅ | Porta do servidor (ex: `5000`) — obrigatória, o servidor não sobe sem ela |
+| `INTERNAL_API_URL` | Opcional | URL da integração on-prem (Integra). Se ausente, usa Xano. |
+| `ENTITY_CPF` | Opcional | CPF da entidade para a integração on-prem |
+| `SESSION_SECRET` | Futuro | Reservada para autenticação real — não consumida pelo código atual |
+| `LOG_LEVEL` | Opcional | Nível de log do Pino (padrão: `info`) |
+
+---
+
+## Decisões de arquitetura
+
+- **API contract-first:** o arquivo `lib/api-spec/openapi.yaml` é a fonte da verdade. Schemas Zod (`lib/api-zod`) e hooks React Query (`lib/api-client-react`) são gerados automaticamente via Orval — nunca edite esses arquivos à mão; rode `pnpm --filter @workspace/api-spec run codegen` após alterar o spec.
+- **Integração híbrida:** o backend alterna entre a integração cloud (Xano) e a integração on-prem (Integra/TCE-PR) com base na presença da variável `INTERNAL_API_URL`. Isso permite operar em ambientes isolados sem alterar o código.
+- **Autenticação simplificada (mock):** a implementação atual de `auth.ts` retorna o primeiro usuário do banco sem validação real. Deve ser substituída por autenticação real antes de ir para produção.
+- **UI compartilhada via Radix + shadcn/ui:** componentes base ficam em `src/components/ui` dentro do frontend. Componentes de badge e status são compartilhados entre telas — centralize antes de duplicar.
+- **Roteamento com wouter:** escolha deliberada de leveza em vez do React Router. URLs são path-based; sem hash routing.
