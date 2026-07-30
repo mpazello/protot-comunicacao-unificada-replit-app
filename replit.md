@@ -21,6 +21,16 @@ After each design sprint or feature merge, push the current work to GitHub with:
 
 The script stages all changes, commits (with a timestamped default message if none is given), and pushes to `origin/main`. Run it from the workspace root. It is idempotent — if there is nothing new to commit, it skips straight to the push.
 
+## GitHub Sync
+
+After each design sprint or feature merge, push the current work to GitHub with:
+
+```bash
+./scripts/sync-to-github.sh "feat: <short description>"
+```
+
+The script stages all changes, commits (with a timestamped default message if none is given), and pushes to `origin/main`. Run it from the workspace root. It is idempotent — if there is nothing new to commit, it skips straight to the push.
+
 ## Stack
 
 - pnpm workspaces, Node.js 24, TypeScript 5.9
