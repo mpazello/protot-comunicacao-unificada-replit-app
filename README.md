@@ -74,6 +74,7 @@ Servidores e entidades jurisdicionadas ao Tribunal de Contas do Estado do Paran�
 | `pnpm run typecheck` | Verifica tipos em todos os pacotes |
 | `pnpm run build` | Typecheck + build de todos os pacotes |
 | `pnpm --filter @workspace/api-spec run codegen` | Regenera hooks e schemas Zod a partir do spec OpenAPI |
+| `pnpm run codegen:check` | Verifica se os arquivos gerados estão em sincronia com o spec (falha se houver diff — rode após editar `openapi.yaml`) |
 | `pnpm --filter @workspace/db run push` | Aplica mudanças de schema no banco (apenas dev) |
 
 ---

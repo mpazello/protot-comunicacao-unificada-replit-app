@@ -6,7 +6,8 @@
     "preinstall": "sh -c 'rm -f package-lock.json yarn.lock; case \"$npm_config_user_agent\" in pnpm/*) ;; *) echo \"Use pnpm instead\" >&2; exit 1 ;; esac'",
     "build": "pnpm run typecheck && pnpm -r --if-present run build",
     "typecheck:libs": "tsc --build",
-    "typecheck": "pnpm run typecheck:libs && pnpm -r --filter \"./artifacts/**\" --filter \"./scripts\" --if-present run typecheck"
+    "typecheck": "pnpm run typecheck:libs && pnpm -r --filter \"./artifacts/**\" --filter \"./scripts\" --if-present run typecheck",
+    "codegen:check": "pnpm --filter @workspace/api-spec run codegen && git diff --exit-code lib/api-zod/ lib/api-client-react/ && bash -c 'untracked=$(git ls-files --others --exclude-standard lib/api-zod/ lib/api-client-react/); if [ -n \"$untracked\" ]; then echo \"Untracked generated files detected:\n$untracked\" >&2; exit 1; fi'"
   },
   "private": true,
   "dependencies": {
