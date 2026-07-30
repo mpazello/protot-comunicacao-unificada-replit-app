@@ -112,7 +112,7 @@ export default function Dashboard() {
   const recentInformativos = (informativos ?? []).slice(0, 3);
 
   return (
-    <div className="px-6 md:px-10 py-6 space-y-6 max-w-5xl">
+    <div className="px-6 md:px-10 py-6 space-y-6 w-full">
 
       {/* Page title + breadcrumb */}
       <div>
