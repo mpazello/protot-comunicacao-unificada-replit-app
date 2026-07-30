@@ -18,6 +18,7 @@ import {
 import { Skeleton } from "@/components/ui/skeleton";
 import { formatDate, formatDateTime } from "@/lib/utils";
 import { differenceInDays, parseISO } from "date-fns";
+import { StatusBadge, OrigemBadge } from "@/components/demanda-badges";
 
 // ─── helpers ──────────────────────────────────────────────────────────────────
 function daysRemaining(deadline: string | null | undefined): number | null {
@@ -27,38 +28,6 @@ function daysRemaining(deadline: string | null | undefined): number | null {
   } catch {
     return null;
   }
-}
-
-// ─── Status badge ─────────────────────────────────────────────────────────────
-function StatusBadge({ status }: { status: string }) {
-  const styles: Record<string, string> = {
-    Vencida: "bg-[#E53935] text-white",
-    Atrasada: "bg-[#E53935] text-white",
-    Pendente: "bg-[#0068AB] text-white",
-    Concluída: "bg-[#1B5E20] text-white",
-    Respondida: "bg-[#1B5E20] text-white",
-  };
-  return (
-    <span className={`inline-flex items-center px-2.5 py-0.5 rounded text-xs font-semibold ${styles[status] ?? "bg-[#F1F5F9] text-[#5A7295]"}`}>
-      {status}
-    </span>
-  );
-}
-
-// ─── System origin badge ──────────────────────────────────────────────────────
-function OrigemBadge({ system }: { system: string }) {
-  const colorMap: Record<string, string> = {
-    CACO: "bg-[#F1F5F9] text-[#334155] border-[#CBD5E1]",
-    "E-CONTAS": "bg-[#E8F5E9] text-[#1B5E20] border-[#C8E6C9]",
-    INTEGRA: "bg-[#E6F2F9] text-[#005086] border-[#B3D9F0]",
-    SGA: "bg-[#F1F5F9] text-[#5A7295] border-[#CBD5E1]",
-  };
-  const style = colorMap[system.toUpperCase()] ?? "bg-[#F1F5F9] text-[#5A7295] border-[#CBD5E1]";
-  return (
-    <span className={`inline-flex items-center px-2.5 py-0.5 rounded border text-xs font-semibold font-mono ${style}`}>
-      {system}
-    </span>
-  );
 }
 
 // ─── Main ─────────────────────────────────────────────────────────────────────
@@ -150,9 +119,9 @@ export default function DemandaDetail() {
         {/* Header */}
         <div className="px-6 md:px-8 py-6 border-b border-[#E4E8EF] bg-[#F8FAFC]">
           <div className="flex flex-wrap items-center gap-2 mb-4">
-            <OrigemBadge system={demanda.system} />
+            <OrigemBadge system={demanda.system} variant="pill" />
             <span className="text-sm font-mono text-[#5A7295]">#{demanda.systemId}</span>
-            <StatusBadge status={demanda.status} />
+            <StatusBadge status={demanda.status} size="md" />
             {demanda.unread && (
               <span className="inline-flex items-center px-1.5 py-0.5 text-[10px] font-semibold bg-[#E6F2F9] text-[#0068AB] border border-[#B3E5FC] rounded">
                 Novo

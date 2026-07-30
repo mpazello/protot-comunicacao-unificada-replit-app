@@ -21,22 +21,7 @@ import {
 } from "lucide-react";
 import { Skeleton } from "@/components/ui/skeleton";
 import { formatDate } from "@/lib/utils";
-
-// ─── System origin badge ──────────────────────────────────────────────────────
-function OrigemBadge({ system }: { system: string }) {
-  const colorMap: Record<string, string> = {
-    CACO: "bg-[#F1F5F9] text-[#334155] border-[#CBD5E1]",
-    "E-CONTAS": "bg-[#E8F5E9] text-[#1B5E20] border-[#C8E6C9]",
-    INTEGRA: "bg-[#E6F2F9] text-[#005086] border-[#B3D9F0]",
-    SGA: "bg-[#F1F5F9] text-[#5A7295] border-[#CBD5E1]",
-  };
-  const style = colorMap[system.toUpperCase()] ?? "bg-[#F1F5F9] text-[#5A7295] border-[#CBD5E1]";
-  return (
-    <span className={`inline-flex items-center px-2.5 py-0.5 rounded border text-xs font-semibold font-mono ${style}`}>
-      {system}
-    </span>
-  );
-}
+import { OrigemBadge } from "@/components/demanda-badges";
 
 export default function InformativoDetail() {
   const [, params] = useRoute("/informativos/:id");
@@ -129,7 +114,7 @@ export default function InformativoDetail() {
         {/* Header */}
         <div className="px-6 md:px-8 py-6 border-b border-[#E4E8EF] bg-[#F8FAFC]">
           <div className="flex flex-wrap items-center gap-2 mb-4">
-            <OrigemBadge system={info.system} />
+            <OrigemBadge system={info.system} variant="pill" />
             {info.systemId && (
               <span className="text-sm font-mono text-[#5A7295]">#{info.systemId}</span>
             )}

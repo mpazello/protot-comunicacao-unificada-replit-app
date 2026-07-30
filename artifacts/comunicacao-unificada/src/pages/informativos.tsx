@@ -11,7 +11,6 @@ import { useQueryClient } from "@tanstack/react-query";
 import {
   Search,
   Filter,
-  Star,
   CalendarDays,
   Newspaper,
   CheckCircle2,
@@ -22,33 +21,7 @@ import { Skeleton } from "@/components/ui/skeleton";
 import { formatDate, formatDateTime, getSystemColor } from "@/lib/utils";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
-
-// ─── System origin badge ──────────────────────────────────────────────────────
-function OrigemBadge({ system }: { system: string }) {
-  const colorMap: Record<string, string> = {
-    CACO: "text-[#334155]",
-    "E-CONTAS": "text-[#1B5E20]",
-    INTEGRA: "text-[#005086]",
-    SGA: "text-[#5A7295]",
-  };
-  const color = colorMap[system.toUpperCase()] ?? "text-[#5A7295]";
-  return <span className={`text-sm font-medium ${color}`}>{system}</span>;
-}
-
-// ─── Favorite star button ─────────────────────────────────────────────────────
-function FavStar({ active, onClick }: { active?: boolean; onClick: () => void }) {
-  return (
-    <button
-      onClick={(e) => { e.preventDefault(); e.stopPropagation(); onClick(); }}
-      className="p-1 rounded hover:bg-[#FFEDC2]/40 transition-colors"
-      title={active ? "Remover dos favoritos" : "Adicionar aos favoritos"}
-    >
-      <Star
-        className={`w-4 h-4 transition-colors ${active ? "fill-[#CC8B00] text-[#CC8B00]" : "text-[#CCD4E0] hover:text-[#CC8B00]"}`}
-      />
-    </button>
-  );
-}
+import { OrigemBadge, FavStar } from "@/components/demanda-badges";
 
 export default function Informativos() {
   const [searchTerm, setSearchTerm] = useState("");

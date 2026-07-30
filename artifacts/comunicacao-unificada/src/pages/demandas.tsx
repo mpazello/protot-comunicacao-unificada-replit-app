@@ -5,7 +5,6 @@ import { useQueryClient } from "@tanstack/react-query";
 import {
   Search,
   Filter,
-  Star,
   Clock,
   Inbox,
   AlertCircle,
@@ -15,49 +14,7 @@ import { Input } from "@/components/ui/input";
 import { Skeleton } from "@/components/ui/skeleton";
 import { formatDate } from "@/lib/utils";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
-
-// ─── Status badge ─────────────────────────────────────────────────────────────
-function StatusBadge({ status }: { status: string }) {
-  const styles: Record<string, string> = {
-    Vencida: "bg-[#E53935] text-white",
-    Atrasada: "bg-[#E53935] text-white",
-    Pendente: "bg-[#0068AB] text-white",
-    Concluída: "bg-[#1B5E20] text-white",
-    Respondida: "bg-[#1B5E20] text-white",
-  };
-  return (
-    <span className={`inline-flex items-center px-2 py-0.5 rounded text-xs font-semibold ${styles[status] ?? "bg-[#F1F5F9] text-[#5A7295]"}`}>
-      {status}
-    </span>
-  );
-}
-
-// ─── System origin badge ──────────────────────────────────────────────────────
-function OrigemBadge({ system }: { system: string }) {
-  const colorMap: Record<string, string> = {
-    CACO: "text-[#334155]",
-    "E-CONTAS": "text-[#1B5E20]",
-    INTEGRA: "text-[#005086]",
-    SGA: "text-[#5A7295]",
-  };
-  const color = colorMap[system.toUpperCase()] ?? "text-[#5A7295]";
-  return <span className={`text-sm font-medium ${color}`}>{system}</span>;
-}
-
-// ─── Favorite star button ─────────────────────────────────────────────────────
-function FavStar({ active, onClick }: { active?: boolean; onClick: () => void }) {
-  return (
-    <button
-      onClick={(e) => { e.preventDefault(); e.stopPropagation(); onClick(); }}
-      className="p-1 rounded hover:bg-[#FFEDC2]/40 transition-colors"
-      title={active ? "Remover dos favoritos" : "Adicionar aos favoritos"}
-    >
-      <Star
-        className={`w-4 h-4 transition-colors ${active ? "fill-[#CC8B00] text-[#CC8B00]" : "text-[#CCD4E0] hover:text-[#CC8B00]"}`}
-      />
-    </button>
-  );
-}
+import { StatusBadge, OrigemBadge, FavStar } from "@/components/demanda-badges";
 
 export default function Demandas() {
   const [searchTerm, setSearchTerm] = useState("");

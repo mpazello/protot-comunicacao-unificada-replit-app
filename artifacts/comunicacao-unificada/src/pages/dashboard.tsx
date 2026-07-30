@@ -12,54 +12,13 @@ import {
   Clock,
   Newspaper,
   Activity,
-  Star,
   CheckCircle2,
   ArrowRight,
 } from "lucide-react";
 import { Skeleton } from "@/components/ui/skeleton";
 import { formatDate, getSystemColor } from "@/lib/utils";
 import { useQueryClient } from "@tanstack/react-query";
-
-// ─── Status badge ────────────────────────────────────────────────────────────
-function StatusBadge({ status }: { status: string }) {
-  const styles: Record<string, string> = {
-    Vencida: "bg-[#E53935] text-white",
-    Pendente: "bg-[#0068AB] text-white",
-    Concluída: "bg-[#1B5E20] text-white",
-  };
-  return (
-    <span className={`inline-flex items-center px-2 py-0.5 rounded text-xs font-semibold ${styles[status] ?? "bg-muted text-muted-foreground"}`}>
-      {status}
-    </span>
-  );
-}
-
-// ─── System origin badge ──────────────────────────────────────────────────────
-function OrigemBadge({ system }: { system: string }) {
-  const colorMap: Record<string, string> = {
-    CACO: "text-[#334155]",
-    "E-CONTAS": "text-[#1B5E20]",
-    INTEGRA: "text-[#005086]",
-    SGA: "text-[#5A7295]",
-  };
-  const color = colorMap[system.toUpperCase()] ?? "text-muted-foreground";
-  return <span className={`text-sm font-medium ${color}`}>{system}</span>;
-}
-
-// ─── Favorite star button ─────────────────────────────────────────────────────
-function FavStar({ active, onClick }: { active?: boolean; onClick: () => void }) {
-  return (
-    <button
-      onClick={(e) => { e.preventDefault(); e.stopPropagation(); onClick(); }}
-      className="p-1 rounded hover:bg-accent-100 transition-colors"
-      title={active ? "Remover dos favoritos" : "Adicionar aos favoritos"}
-    >
-      <Star
-        className={`w-4 h-4 transition-colors ${active ? "fill-[#CC8B00] text-[#CC8B00]" : "text-[#CCD4E0] hover:text-[#CC8B00]"}`}
-      />
-    </button>
-  );
-}
+import { StatusBadge, OrigemBadge, FavStar } from "@/components/demanda-badges";
 
 // ─── Metric stat card with top-border accent ──────────────────────────────────
 interface StatCardProps {
