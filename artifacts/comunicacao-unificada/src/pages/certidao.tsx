@@ -148,7 +148,7 @@ export default function Certidao() {
               )}
 
               <a
-                href="https://www.tce.pr.gov.br"
+                href="https://www.tce.pr.gov.br/para-o-fiscalizado/servicos/certidoes/certidao-liberatoria/"
                 target="_blank"
                 rel="noreferrer"
                 className={`inline-flex items-center gap-2 px-5 py-2.5 rounded-md text-sm font-semibold text-white transition-colors ${
