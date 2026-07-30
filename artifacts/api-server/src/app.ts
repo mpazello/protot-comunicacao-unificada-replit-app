@@ -37,6 +37,37 @@ app.use(
           statusCode: res.statusCode,
         };
       },
+    },
+  }),
+);
 
+// Allow same-origin and proxied requests; credentials (session cookie) included.
+app.use(cors({ origin: true, credentials: true }));
+app.use(express.json());
+app.use(express.urlencoded({ extended: true }));
+
+// Persist sessions in PostgreSQL so they survive server restarts.
 const PgSession = ConnectPgSimple(session);
+
+app.use(
+  session({
+    store: new PgSession({
+      pool,
+      tableName: "sessions",
+      createTableIfMissing: true,
+    }),
+    secret: SESSION_SECRET,
+    resave: false,
+    saveUninitialized: false,
+    cookie: {
+      httpOnly: true,
+      secure: process.env.NODE_ENV === "production",
+      sameSite: "lax",
+      maxAge: 8 * 60 * 60 * 1000, // 8 hours
+    },
+  }),
+);
+
+app.use("/api", router);
+
 export default app;
