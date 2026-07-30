@@ -54,7 +54,9 @@ app.use(
     store: new PgSession({
       pool,
       tableName: "sessions",
-      createTableIfMissing: true,
+      // createTableIfMissing breaks when bundled by esbuild (path to table.sql
+      // becomes relative to dist/ instead of the package). The table is created
+      // by the db initialisation script instead.
     }),
     secret: SESSION_SECRET,
     resave: false,
